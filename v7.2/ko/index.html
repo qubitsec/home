@@ -570,6 +570,54 @@ body[data-page="index.html"] #pqc-xwaf .pqc-home-note {
 }
 </style>
 
+
+<style id="home-soc-report-row-hover" data-build="20261212-soc-report-rows-1">
+/* Hover only the three report rows. The surrounding report panel remains unchanged. */
+body[data-page="index.html"] #soc .a-report-line {
+  position: relative;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 12px 10px;
+  margin-left: -10px;
+  margin-right: -10px;
+  transition: background-color .2s ease, border-color .2s ease,
+              box-shadow .2s ease, transform .2s ease;
+}
+body[data-page="index.html"] #soc .a-report-line > span:first-child {
+  transition: background-color .2s ease, color .2s ease, box-shadow .2s ease;
+}
+@media (any-hover: hover) {
+  body[data-page="index.html"] #soc .a-report-line:hover,
+  body[data-page="index.html"] #soc .a-report-line.is-pointer-hover {
+    background: #f0f5ff;
+    border-color: #d4e1fb;
+    box-shadow: 0 7px 18px rgba(31, 67, 139, .09);
+    transform: translateX(4px);
+  }
+  body[data-page="index.html"] #soc .a-report-line:hover > span:first-child,
+  body[data-page="index.html"] #soc .a-report-line.is-pointer-hover > span:first-child {
+    background: #dce8ff;
+    color: #2458e8;
+    box-shadow: 0 0 0 3px rgba(72, 119, 226, .09);
+  }
+}
+body[data-page="index.html"] #soc .a-report-line:focus-within {
+  background: #f0f5ff;
+  border-color: #b9cdf5;
+  box-shadow: 0 0 0 3px rgba(72, 119, 226, .10);
+}
+@media (prefers-reduced-motion: reduce) {
+  body[data-page="index.html"] #soc .a-report-line,
+  body[data-page="index.html"] #soc .a-report-line > span:first-child {
+    transition: none;
+  }
+  body[data-page="index.html"] #soc .a-report-line:hover,
+  body[data-page="index.html"] #soc .a-report-line.is-pointer-hover {
+    transform: none;
+  }
+}
+</style>
+
 </head>
 <body data-page="index.html" data-website-version="7.1">
 <a class="skip-link" href="#main">본문으로 바로가기</a>
