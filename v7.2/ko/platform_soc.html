@@ -283,6 +283,34 @@ body[data-page="platform_soc.html"] #main.soc-story .subhero-grid {grid-template
 body[data-page="platform_soc.html"] #main.soc-story .subhero h1 {font-size:clamp(32px,3.5vw,50px);line-height:1.45;letter-spacing:-.045em;word-break:keep-all;overflow-wrap:anywhere;}
 body[data-page="platform_soc.html"] #main.soc-story .subhero .lead {max-width:710px;}
 body[data-page="platform_soc.html"] #main.soc-story .soc-story-hero-copy {padding-top:6px;}
+/* SOC blog resource link below the hero actions. */
+body[data-page="platform_soc.html"] #main.soc-story .soc-story-blog {
+ margin:16px 0 0;
+ font-size:15px;
+ line-height:1.8;
+}
+body[data-page="platform_soc.html"] #main.soc-story .soc-story-blog-link {
+ display:inline;
+ color:var(--soc-blue);
+ font-size:inherit;
+ font-weight:600;
+ white-space:normal;
+ word-break:keep-all;
+ overflow-wrap:anywhere;
+ text-decoration:underline;
+ text-decoration-color:#b8cdf5;
+ text-decoration-thickness:1px;
+ text-underline-offset:5px;
+}
+body[data-page="platform_soc.html"] #main.soc-story .soc-story-blog-link:is(:hover,:focus-visible) {
+ color:#1c47c1;
+ text-decoration-color:currentColor;
+}
+body[data-page="platform_soc.html"] #main.soc-story .soc-story-blog-link:focus-visible {
+ outline:3px solid var(--soc-blue);
+ outline-offset:4px;
+ border-radius:2px;
+}
 body[data-page="platform_soc.html"] #main.soc-story .soc-story-board {display:block;padding:24px 26px 20px;background:#fff;border:1px solid var(--soc-line);border-radius:16px;box-shadow:0 12px 40px #203f7010;min-width:0;}
 body[data-page="platform_soc.html"] #main.soc-story .soc-story-board-top {display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:18px;}
 body[data-page="platform_soc.html"] #main.soc-story .soc-story-board-brand {font-size:13px;font-weight:700;color:var(--soc-blue);letter-spacing:.015em;}
@@ -434,6 +462,9 @@ body[data-page="platform_soc.html"] #main.soc-story .soc-story-board h2 br {disp
     <h1 id="soc-story-title">보안관제의 부담,<br/>어떻게 줄일 수 있을까요?</h1>
     <p class="lead">인수인계와 업무 연속성, 야간·휴일의 분석 부담, 다양한 보안 제품의 학습과 검증. PLURA-SOC는 통합 플랫폼과 AI-Harness로 관제 전문가의 판단과 대응을 뒷받침합니다.</p>
     <div class="btn-row"><a class="btn btn-primary" href="contact.html?plan=soc">PLURA-XDR + SOC 상담<svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a><a class="btn btn-line" href="#service">AI 관제 흐름 보기<svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+    <p class="soc-story-blog">
+     <a class="text-link soc-story-blog-link" href="https://blog.plura.io/ko/tags/soc/" target="_blank" rel="noopener noreferrer" title="새 탭에서 열림" aria-label="PLURA-Blog · SOC 보안관제 더 알아보기 (새 탭에서 열림)">🌐 PLURA-Blog · SOC 보안관제 더 알아보기 ↗</a>
+    </p>
    </div>
    <aside class="subhero-aside soc-story-board" id="soc-story-board" aria-labelledby="soc-story-board-title">
     <div class="soc-story-board-top"><span class="soc-story-board-brand">PLURA-XDR + SOC</span><span class="soc-story-badge">통합 운영</span></div>
