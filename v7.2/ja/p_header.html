@@ -65,12 +65,127 @@
   .site-header #plura-login-mobile { transition: none; }
 }
 </style>
+<style id="plura-language-header">
+/* Native disclosure. The existing nav-group handlers support Escape and outside clicks. */
+.site-header .header-actions { gap:clamp(8px,1vw,14px); }
+.site-header .header-actions .plura-language {
+  position:relative; flex:0 0 auto; margin:0; padding:0; border:0;
+}
+.site-header .header-actions .plura-language > summary {
+  display:flex; align-items:center; justify-content:center; gap:6px;
+  box-sizing:border-box; min-width:40px; min-height:40px; padding:0 8px;
+  border:0; border-radius:7px; color:#334a69; background:transparent; cursor:pointer;
+  list-style:none; font-size:13px; line-height:1.4; font-weight:600;
+  letter-spacing:0; white-space:nowrap; user-select:none;
+}
+.site-header .plura-language > summary::-webkit-details-marker { display:none; }
+.site-header .plura-language > summary::marker { content:""; }
+.site-header .plura-language .plura-globe { width:18px; height:18px; flex:none; }
+.site-header .plura-language .plura-lang-arrow { width:13px; height:13px; color:#607591; }
+.site-header .plura-language[open] .plura-lang-arrow { transform:rotate(180deg); }
+.site-header .header-actions .plura-language[open] > summary,
+.site-header .header-actions .plura-language > summary:is(:hover,:focus-visible,.is-pointer-hover,.ph-keyboard) {
+  background:#eef4ff; color:#194fbf;
+}
+.site-header .plura-language .plura-lang-options {
+  box-sizing:border-box; position:absolute; z-index:5; top:calc(100% + 8px); right:0;
+  width:160px; max-width:calc(100vw - 32px); padding:6px;
+  border:1px solid #d9e3f1; border-radius:11px; background:#fff;
+  box-shadow:0 12px 32px rgba(22,46,89,.14),0 2px 6px rgba(22,46,89,.04);
+}
+.site-header .plura-language .plura-lang-options > :is(a,span) {
+  display:flex; align-items:center; justify-content:space-between; min-height:42px;
+  box-sizing:border-box; padding:8px 12px; margin:0; background:transparent; border:0;
+  border-radius:6px; color:#283e5c; font-size:14px; font-weight:500; line-height:1.5;
+  white-space:nowrap; letter-spacing:0; text-decoration:none;
+}
+.site-header .plura-language .plura-lang-options > a:is(:hover,:focus-visible,.is-pointer-hover,.ph-keyboard) {
+  color:#174bb6; background:#f3f6fb;
+}
+.site-header .plura-language .plura-lang-options > [aria-current="true"] {
+  color:#194fbf; background:#eaf1ff; font-weight:700;
+}
+.site-header .plura-language [aria-current="true"]::after {
+  content:""; display:block; width:10px; height:5px; margin:0 1px 3px 8px;
+  border:solid currentColor; border-width:0 0 2px 2px; transform:rotate(-45deg);
+}
+.site-header .header-actions .plura-language :is(summary,a):focus-visible {
+  outline:2px solid #2458e8; outline-offset:1px;
+}
+@media (min-width:1024px) and (max-width:1279px) {
+  .site-header .wrap.nav-inner { column-gap:15px; }
+  .site-header .nav-inner .main-nav { column-gap:14px; }
+}
+@media (min-width:1024px) and (max-width:1149px) {
+  .site-header .wrap.nav-inner, .site-header .nav-inner .main-nav { column-gap:11px; }
+  .site-header .nav-inner .main-nav .nav-group > summary > .icon { width:13px; height:13px; }
+  body[data-page="index.html"] .site-header .nav-inner .brand { gap:8px; }
+  body[data-page="index.html"] .site-header .nav-inner .brand-label { font-size:9px; padding-left:8px; letter-spacing:.04em; }
+  .site-header .nav-inner .header-actions { gap:8px; }
+}
+@media (max-width:600px), (min-width:1024px) and (max-width:1149px) {
+  .site-header .header-actions .plura-language > summary { padding:0; width:40px; }
+  .site-header .header-actions .plura-language > summary :is(span,.plura-lang-arrow) { display:none; }
+  .site-header .header-actions .plura-language .plura-globe { width:20px; height:20px; }
+}
+@media (max-width:600px) {
+  .site-header .nav-inner .header-actions { gap:6px; }
+  .site-header .plura-language .plura-lang-options { left:50%; right:auto; transform:translateX(-50%); }
+  .site-header .plura-language .plura-lang-options > :is(a,span) { min-height:44px; }
+}
+@media (max-width:420px) {
+  body[data-page="index.html"] .site-header .nav-inner .brand { flex-direction:column; align-items:flex-start; gap:3px; }
+  body[data-page="index.html"] .site-header .nav-inner .brand-label { padding-left:0; border-left:0; }
+  body[data-page] .site-header .wrap.nav-inner { column-gap:7px; }
+}
+@media (max-width:359px) {
+  .site-header .nav-inner .header-actions { gap:3px; }
+  .site-header .nav-inner .header-actions .btn { font-size:11px; padding-inline:8px; }
+}
+</style>
 <div class="wrap nav-inner">
 <a aria-label="PLURA ホーム" class="brand" href="index.html"><img alt="PLURA" height="68" src="../res/images/logo_over.png" width="230"/><span class="brand-label">SECURITY<br/>PLATFORM</span></a>
 <nav aria-label="メインメニュー" class="main-nav" id="primary-nav"><details class="nav-group"><summary>PLURA-XDR<svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="dropdown"><p class="dropdown-title">ONE INTEGRATED PLATFORM</p><a href="platform_xdr.html"><strong>プラットフォーム概要</strong><span>ログの収集から対応まで</span></a><a href="ai.html"><strong>AI分析と対応</strong><span>AIによる攻撃にAIで対抗</span></a><a href="mitreattack.html"><strong>MITRE ATT&amp;CKに基づく検知</strong><span>挙動、テクニックID、攻撃の流れ</span></a><a href="zta.html"><strong>ゼロトラスト</strong><span>継続的な検証と分析、ポリシーに基づく対応</span></a><a href="platform.html"><strong>統合セキュリティ機能</strong><span>WAF · EDR · SIEM · SOAR · Forensic</span></a></div></details><details class="nav-group"><summary>AI SOC<svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="dropdown"><p class="dropdown-title">PLURA-XDR + SOC</p><a href="platform_soc.html"><strong>PLURA-XDR + SOC</strong><span>PLURA-XDRと専門チームによる監視</span></a><a href="soc-operation.html"><strong>SOCの運用体制</strong><span>調査、対応、報告、改善</span></a></div></details><details class="nav-group"><summary>脅威対策<svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="dropdown"><p class="dropdown-title">THREAT-LED DEFENSE</p><a href="threats.html"><strong>脅威対策の概要</strong><span>攻撃の全体像を把握</span></a><a href="web-attack.html"><strong>Web攻撃とWebシェル</strong><span>Webリクエストからサーバー内の挙動まで</span></a><a href="underattack.html"><strong>リスト型攻撃</strong><span>アカウント乗っ取りの検知とログイン保護</span></a><a href="data-exfiltration.html"><strong>情報漏えい</strong><span>漏えいの兆候と判断の根拠</span></a><a href="ransomware.html"><strong>ランサムウェア</strong><span>挙動の変化を捉え、被害の拡大を防止</span></a><a href="zero-day.html"><strong>ゼロデイ攻撃と検知回避</strong><span>AIで亜種や検知回避に対応</span></a></div></details><details class="nav-group"><summary>導入事例・資料<svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="dropdown"><p class="dropdown-title">EVIDENCE &amp; INSIGHTS</p><a href="customer.html"><strong>導入企業</strong><span>PLURAをご利用のお客様</span></a><a href="casestudy.html"><strong>導入事例</strong><span>攻撃の種類や環境別に見る対応事例</span></a><a href="video.html"><strong>動画・資料</strong><span>動画、ドキュメント、チェックリスト</span></a><a href="ad.html"><strong>ラジオCM・新聞広告</strong><span>CM音源と放送情報</span></a><a href="trust.html"><strong>技術と信頼性</strong><span>技術の仕組みと検証方法</span></a></div></details><details class="nav-group"><summary>導入のご案内<svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="dropdown"><p class="dropdown-title">BUILD YOUR SECURITY OPERATIONS</p><a href="adoption.html"><strong>運用形態と導入の流れ</strong><span>自社運用と監視サービスの比較</span></a><a href="license.html"><strong>ライセンス別の機能</strong><span>プラン別の機能とログの閲覧期間</span></a><a href="campaign-poc.html"><strong>有償PoCキャンペーン</strong><span>導入時に検証費用を充当</span></a><a href="contact.html"><strong>導入のご相談</strong><span>お客様の環境に合わせた導入設計</span></a></div></details><div class="plura-mobile-logins" role="group" aria-label="サービスへのログイン">
   <span>サービスへのログイン</span>
   <a class="plura-login-direct" id="plura-login-mobile" href="https://xdr.plura.io/" target="_blank" rel="noopener noreferrer" aria-label="PLURA-XDRにログイン（新しいタブで開く）">ログイン</a>
 </div></nav>
-<div class="header-actions"><a class="login-link plura-login-direct" id="plura-login-desktop" href="https://xdr.plura.io/" target="_blank" rel="noopener noreferrer" aria-label="PLURA-XDRにログイン（新しいタブで開く）">ログイン</a><a class="btn btn-primary" href="contact.html">導入相談 <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></div>
+<div class="header-actions">
+<details class="nav-group plura-language">
+  <summary aria-label="言語を選択、現在の言語は日本語" title="言語を選択"><svg class="plura-globe" width="18" height="18" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9.25"/><ellipse cx="12" cy="12" rx="4.15" ry="9.25"/><path d="M2.75 12h18.5"/></svg><span lang="ja">日本語</span><svg class="plura-lang-arrow" width="13" height="13" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+  <div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/index.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/index.html">English</a></div>
+</details>
+<a class="login-link plura-login-direct" id="plura-login-desktop" href="https://xdr.plura.io/" target="_blank" rel="noopener noreferrer" aria-label="PLURA-XDRにログイン（新しいタブで開く）">ログイン</a><a class="btn btn-primary" href="contact.html">導入相談 <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></div>
 <button aria-controls="primary-nav" aria-expanded="false" aria-label="メニューを開く" class="menu-button" id="menu-toggle" type="button"><span data-menu-icon=""><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></span><span data-close-icon="" hidden=""><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"></path></svg></span></button>
 </div></header>
+
+<!-- Same-page links for the existing include.js page variants. Default: index.html. -->
+<template data-include-page="ad.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/ad.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/ad.html">English</a></div></template>
+<template data-include-page="adoption.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/adoption.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/adoption.html">English</a></div></template>
+<template data-include-page="ai.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/ai.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/ai.html">English</a></div></template>
+<template data-include-page="campaign-poc.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/campaign-poc.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/campaign-poc.html">English</a></div></template>
+<template data-include-page="casestudy.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/casestudy.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/casestudy.html">English</a></div></template>
+<template data-include-page="contact.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/contact.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/contact.html">English</a></div></template>
+<template data-include-page="customer.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/customer.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/customer.html">English</a></div></template>
+<template data-include-page="data-exfiltration.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/data-exfiltration.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/data-exfiltration.html">English</a></div></template>
+<template data-include-page="license.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/license.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/license.html">English</a></div></template>
+<template data-include-page="mitreattack.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/mitreattack.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/mitreattack.html">English</a></div></template>
+<template data-include-page="platform.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/platform.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/platform.html">English</a></div></template>
+<template data-include-page="platform_backup.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/platform_backup.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/platform_backup.html">English</a></div></template>
+<template data-include-page="platform_edr.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/platform_edr.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/platform_edr.html">English</a></div></template>
+<template data-include-page="platform_forensic.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/platform_forensic.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/platform_forensic.html">English</a></div></template>
+<template data-include-page="platform_siem.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/platform_siem.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/platform_siem.html">English</a></div></template>
+<template data-include-page="platform_soar.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/platform_soar.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/platform_soar.html">English</a></div></template>
+<template data-include-page="platform_soc.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/platform_soc.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/platform_soc.html">English</a></div></template>
+<template data-include-page="platform_sysmon.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/platform_sysmon.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/platform_sysmon.html">English</a></div></template>
+<template data-include-page="platform_vas.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/platform_vas.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/platform_vas.html">English</a></div></template>
+<template data-include-page="platform_waf.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/platform_waf.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/platform_waf.html">English</a></div></template>
+<template data-include-page="platform_xdr.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/platform_xdr.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/platform_xdr.html">English</a></div></template>
+<template data-include-page="ransomware.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/ransomware.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/ransomware.html">English</a></div></template>
+<template data-include-page="soc-operation.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/soc-operation.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/soc-operation.html">English</a></div></template>
+<template data-include-page="threats.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/threats.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/threats.html">English</a></div></template>
+<template data-include-page="trust.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/trust.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/trust.html">English</a></div></template>
+<template data-include-page="underattack.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/underattack.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/underattack.html">English</a></div></template>
+<template data-include-page="video.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/video.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/video.html">English</a></div></template>
+<template data-include-page="web-attack.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/web-attack.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/web-attack.html">English</a></div></template>
+<template data-include-page="zero-day.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/zero-day.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/zero-day.html">English</a></div></template>
+<template data-include-page="zta.html" data-include-replace=".plura-lang-options"><div class="plura-lang-options"><a lang="ko" hreflang="ko" href="../ko/zta.html">한국어</a><span lang="ja" aria-current="true">日本語</span><a lang="en" hreflang="en" href="../en/zta.html">English</a></div></template>
