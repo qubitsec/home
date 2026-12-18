@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="light" name="color-scheme"/><meta content="#2458e8" name="theme-color"/>
+<title>PLURA-XDR | Fight AI attacks with AI</title><meta content="PLURA-XDR counters AI attacks with AI, maps detections to MITRE ATT&amp;CK and defends against credential stuffing. Support Zero Trust with continuous verification, analysis and response." name="description"/>
+<meta content="Qubit Security Inc." name="author"/><meta content="7.1-20260919-links" name="plura-website-version"/>
+<!-- Review build. Enable indexing only after the release checklist is approved. -->
+<meta content="noindex, follow" name="robots"/><link href="https://www.plura.io/en/index.html" rel="canonical"/>
+<meta content="website" property="og:type"/><meta content="en_US" property="og:locale"/><meta content="PLURA" property="og:site_name"/>
+<meta content="PLURA-XDR | Fight AI attacks with AI" property="og:title"/><meta content="PLURA-XDR counters AI attacks with AI, maps detections to MITRE ATT&amp;CK and defends against credential stuffing. Support Zero Trust with continuous verification, analysis and response." property="og:description"/><meta content="https://www.plura.io/en/index.html" property="og:url"/>
+<link href="../res/images/favicon.ico" rel="icon"/>
+<!-- Typeface is loaded remotely. Offline use falls back to locally installed fonts. -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="../res/css/site.css?v=7.1-20260917-final" rel="stylesheet"/>
+<script defer="" src="../res/js/include.js?v=7.1-20260922-shared-1" data-site-script="../res/js/site.js?v=7.1-20260917-final"></script>
+<!-- Shared description typography; intentionally after page-specific styles. -->
+<link rel="stylesheet" href="../res/css/readability.css?v=7.1-20260917-final"/>
+
+<style id="plura-site-hover-styles" data-build="20260919-all-1">
+@media screen and (any-hover:hover) {
+html:not([data-plura-all-hover-ready]) #main :is(.card,.plan-card,.threat-card,.resource-card,.resource-link,.a-value-card,.zt-support-card,.zt-model-item,.zt-detail-card,.soc-report-card,.platform-soc-report-card,.certificate-card,.quote-card,.contact-simple__card,.arch-step):hover {border-color:#8daef5;box-shadow:0 10px 28px rgba(28,72,156,.13);transform:translateY(-3px);}
+html:not([data-plura-all-hover-ready]) #main :is(.large-step,.timeline-step,.feature-line,.evidence-row,.report-line,.analysis-row,.a-report-line):hover {background-color:#f1f6ff;box-shadow:inset 3px 0 0 #2458e8;}
+html:not([data-plura-all-hover-ready]) #main .zt-workflow > article:hover {background-color:#f1f6ff;box-shadow:inset 3px 0 0 #2458e8;}
+}
+/* PLURA / entire KO / input-aware feedback. Existing inline and shared CSS stays intact. */
+@media screen {
+.btn:is(.is-pointer-hover,.ph-keyboard) {transform:translateY(-2px)}
+.btn-primary:is(.is-pointer-hover,.ph-keyboard) {filter:brightness(.94)}
+.btn-secondary:is(.is-pointer-hover,.ph-keyboard) {border-color:var(--accent)}
+.text-link:is(.is-pointer-hover,.ph-keyboard) {text-decoration:underline;text-underline-offset:5px}
+.main-nav a:is(.is-pointer-hover,.ph-keyboard) {color:var(--accent)}
+.resource-link:is(.is-pointer-hover,.ph-keyboard) .icon {transform:translate(3px,-3px)}
+.threat-tabs button:is(.is-pointer-hover,.ph-keyboard):not([aria-selected=true]) {border-color:var(--accent)}
+.nav-group>summary:is(.is-pointer-hover,.ph-keyboard) {color:var(--accent)}
+.main-nav .dropdown a:is(.is-pointer-hover,.ph-keyboard) {background:#eef3ff;color:var(--accent)}
+.a-value-card h3 a:is(.is-pointer-hover,.ph-keyboard) {color:var(--accent)}
+.a-value-card:is(.is-pointer-hover,.ph-keyboard) {border-color:#bbcef6;box-shadow:0 8px 28px #193e7110}
+.footer-col a:is(.is-pointer-hover,.ph-keyboard) {color:var(--accent)}
+.footer-info a:is(.is-pointer-hover,.ph-keyboard) {color:var(--accent)}
+.footer-legal a:is(.is-pointer-hover,.ph-keyboard),
+.footer-languages a:is(.is-pointer-hover,.ph-keyboard) {color:var(--accent)}
+.v71-home .hero-footnote a:is(.is-pointer-hover,.ph-keyboard) {color:var(--accent)}
+@media all {
+.a-hero .a-visual > .a-console:is(.is-pointer-hover,.ph-keyboard) {border-color: #a9bff5;
+    box-shadow: 0 28px 64px rgba(32, 67, 133, 0.17),
+                0 0 0 3px rgba(36, 88, 232, 0.045);}
+.a-hero .a-visual > .a-console:is(.is-pointer-hover,.ph-keyboard) .a-console-head {background-color: #1d365b;}
+.a-hero .a-visual > .a-console:is(.is-pointer-hover,.ph-keyboard) .console-brand::before {background-color: #a6c6ff;
+    box-shadow: 0 0 0 4px rgba(117, 163, 255, 0.13),
+                0 0 12px rgba(117, 163, 255, 0.55);}
+.a-hero .a-visual > .a-console .a-flow-step:is(.is-pointer-hover,.ph-keyboard) .a-flow-icon {transform: translateY(-4px) scale(1.06);
+    color: #fff;
+    background-color: #2458e8;
+    border-color: #2458e8;
+    box-shadow: 0 8px 18px rgba(36, 88, 232, 0.23);}
+.a-hero .a-visual > .a-console .a-flow-step:is(.is-pointer-hover,.ph-keyboard) > b,
+.a-hero .a-visual > .a-console .a-flow-step:is(.is-pointer-hover,.ph-keyboard) > small {color: #2458e8;}
+.a-hero .a-visual > .a-console .a-console-row:is(.is-pointer-hover,.ph-keyboard) {background-color: #f2f6ff;
+    box-shadow: -8px 0 0 #f2f6ff, 8px 0 0 #f2f6ff;}
+.a-hero .a-visual > .a-console .a-console-row:is(.is-pointer-hover,.ph-keyboard) > span:first-child {color: #fff;
+    background-color: #2458e8;
+    border-color: #2458e8;
+    transform: translateX(3px);}
+.a-hero .a-visual > .a-console .a-console-row:is(.is-pointer-hover,.ph-keyboard) > div {transform: translateX(3px);}
+.a-hero .a-visual > .a-console .a-console-row:is(.is-pointer-hover,.ph-keyboard) strong {color: #2458e8;}
+.a-hero .a-visual > .a-console .a-console-row:is(.is-pointer-hover,.ph-keyboard) > .icon {color: #2458e8;
+    transform: translateX(3px);}
+.a-hero .a-visual > .a-console .a-console-summary:is(.is-pointer-hover,.ph-keyboard) {background-color: #e7efff;
+    box-shadow: inset 0 0 0 1px #c8d8fc, 0 6px 16px rgba(36, 88, 232, 0.07);}
+.a-hero .a-visual > .a-console .a-console-summary:is(.is-pointer-hover,.ph-keyboard) > .icon {color: #1649cf;
+    transform: scale(1.12);}
+.a-hero .a-visual > .a-console .a-side-icons > .icon:is(.is-pointer-hover,.ph-keyboard) {color: #2458e8;
+    transform: scale(1.14);}
+}
+@media (prefers-reduced-motion: no-preference) {
+.a-hero .a-visual > .a-console:is(.is-pointer-hover,.ph-keyboard) .a-flow-step:not(:last-child)::after {background-image: linear-gradient(90deg,
+      transparent 0%, transparent 34%,
+      rgba(36, 88, 232, 0.8) 48%, #789dff 52%,
+      transparent 66%, transparent 100%);
+    background-size: 300% 100%;
+    background-repeat: no-repeat;
+    animation: plura-console-flow-pass 1100ms ease-in-out 1 both;}
+.a-hero .a-visual > .a-console:is(.is-pointer-hover,.ph-keyboard) .a-flow-step:nth-child(2)::after {animation-delay: 120ms;}
+.a-hero .a-visual > .a-console:is(.is-pointer-hover,.ph-keyboard) .a-flow-step:nth-child(3)::after {animation-delay: 240ms;}
+}
+@keyframes plura-console-flow-pass {
+  from { background-position: 100% 0; }
+  to   { background-position: 0% 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+.a-hero .a-visual > .a-console .a-flow-step:is(.is-pointer-hover,.ph-keyboard) .a-flow-icon,
+.a-hero .a-visual > .a-console .a-console-row:is(.is-pointer-hover,.ph-keyboard) > span:first-child,
+.a-hero .a-visual > .a-console .a-console-row:is(.is-pointer-hover,.ph-keyboard) > div,
+.a-hero .a-visual > .a-console .a-console-row:is(.is-pointer-hover,.ph-keyboard) > .icon,
+.a-hero .a-visual > .a-console .a-console-summary:is(.is-pointer-hover,.ph-keyboard) > .icon,
+.a-hero .a-visual > .a-console .a-side-icons > .icon:is(.is-pointer-hover,.ph-keyboard) {transform: none;}
+}
+
+
+}
+/* PLURA: one consistent blue feedback layer, scoped to existing components.
+   No font-size, line-height, padding, grid, width, or document order changes. */
+@media screen {
+  body[data-page] { --ph-blue:#2458e8; --ph-tint:#f1f6ff; --ph-line:#8daef5; }
+  body[data-page] .ph-feedback {
+    transition-property:color,background-color,border-color,box-shadow,transform,filter;
+    transition-duration:200ms;
+    transition-timing-function:ease;
+  }
+  body[data-page] #main [data-ph-kind] :is(.icon,.card-icon,.a-value-top,.zt-support-icon,.timeline-index,.aih-icon,.pa-node-icon,.pa-service-icon,.soc-report-icon,.platform-soc-report-icon) {
+    transition:color 180ms ease,background-color 180ms ease,border-color 180ms ease,transform 180ms ease,box-shadow 180ms ease;
+  }
+  /* Non-clickable containers retain their natural cursor and accessibility semantics. */
+  body[data-page] #main [data-ph-kind="card"]:is(.is-pointer-hover,.ph-keyboard) {
+    border-color:var(--ph-line);
+    box-shadow:0 10px 28px rgba(28,72,156,.13);
+    transform:translateY(-3px);
+  }
+  body[data-page] #main [data-ph-kind="card"]:is(.is-pointer-hover,.ph-keyboard):not(.featured):not(.quote-card) {
+    background-color:var(--ph-tint);
+  }
+  body[data-page] #main [data-ph-kind="card"]:is(.is-pointer-hover,.ph-keyboard):not(.featured) :is(h3,.contact-simple__value) {
+    color:#214fbf;
+  }
+  body[data-page] #main [data-ph-kind="card"]:is(.is-pointer-hover,.ph-keyboard) :is(.card-icon,.zt-support-icon,.soc-report-icon,.platform-soc-report-icon,.contact-simple__icon) {
+    background-color:var(--ph-blue);
+    color:#fff;
+    border-color:var(--ph-blue);
+    transform:translateY(-2px);
+  }
+  body[data-page] #main [data-ph-kind="card"]:is(.is-pointer-hover,.ph-keyboard) .a-value-top > .icon {
+    color:var(--ph-blue); transform:translateY(-2px);
+  }
+  /* Panel feedback doesn't move either the panel or neighbouring copy. */
+  body[data-page] #main [data-ph-kind="panel"]:is(.is-pointer-hover,.ph-keyboard) {
+    border-color:var(--ph-line);
+    box-shadow:0 12px 34px rgba(28,72,156,.13);
+  }
+  body[data-page] #main [data-ph-kind="tile"]:is(.is-pointer-hover,.ph-keyboard) {
+    background-color:var(--ph-tint);
+    box-shadow:inset 0 0 0 1px #a5bff3;
+  }
+  /* Evidence / process rows: no vertical translation, so the target remains stable. */
+  body[data-page] #main [data-ph-kind="row"]:is(.is-pointer-hover,.ph-keyboard) {
+    background-color:var(--ph-tint);
+    border-color:#b1c8f2;
+    box-shadow:inset 3px 0 0 var(--ph-blue);
+  }
+  body[data-page] #main [data-ph-kind="row"]:is(.is-pointer-hover,.ph-keyboard) :is(h3,h4,strong,.row-stage,.source) {
+    color:#214fbf;
+  }
+  body[data-page] #main [data-ph-kind="row"]:is(.is-pointer-hover,.ph-keyboard) > :is(.icon,.mono) {
+    color:var(--ph-blue);
+  }
+  body[data-page] #main [data-ph-kind="row"]:is(.is-pointer-hover,.ph-keyboard) .timeline-index {
+    background-color:var(--ph-blue); border-color:var(--ph-blue); color:#fff;
+    box-shadow:0 0 0 3px rgba(36,88,232,.10);
+  }
+  /* Dark-blue report panels keep light text and never get a white overlay. */
+  body[data-page] #main .analysis-board .analysis-row:is(.is-pointer-hover,.ph-keyboard) {
+    background-color:rgba(120,170,255,.15);
+    box-shadow:inset 3px 0 0 #93b9ff;
+  }
+  body[data-page] #main .analysis-board .analysis-row:is(.is-pointer-hover,.ph-keyboard) :is(b,strong,span) {color:#eef5ff;}
+  body[data-page] #main .data-table tbody tr:is(.is-pointer-hover,.ph-keyboard) > td {
+    background-color:#eff5ff;
+    transition:background-color 180ms ease;
+  }
+  body[data-page] #main [data-ph-kind="faq"]:is(.is-pointer-hover,.ph-keyboard) {
+    color:var(--ph-blue); background-color:var(--ph-tint);
+  }
+  body[data-page] #main [data-ph-kind="faq"]:is(.is-pointer-hover,.ph-keyboard)::after {color:var(--ph-blue);}
+  /* Tabs are preview highlights only. Selection still requires click or keyboard. */
+  body[data-page] #main [data-ph-kind="tab"]:is(.is-pointer-hover,.ph-keyboard):not([aria-selected="true"]):not([aria-pressed="true"]) {
+    color:#214fbf; background-color:#edf3ff; border-color:#9cb7f0;
+  }
+  body[data-page] [data-ph-kind="button"]:is(.is-pointer-hover,.ph-keyboard):not(:disabled):not([aria-disabled="true"]) {
+    box-shadow:0 5px 16px rgba(35,75,155,.19);
+    transform:translateY(-2px);
+  }
+  body[data-page] [data-ph-kind="button"]:is(.is-pointer-hover,.ph-keyboard):is(.btn-primary,.btn-dark) {
+    background-color:#194acd; border-color:#194acd; color:#fff;
+  }
+  body[data-page] #main [data-ph-kind="link"]:is(.is-pointer-hover,.ph-keyboard) {
+    color:var(--ph-blue); text-decoration:underline; text-underline-offset:4px;
+  }
+  body[data-page] #main .a-soc [data-ph-kind="link"]:is(.is-pointer-hover,.ph-keyboard) {color:#dce9ff;}
+  body[data-page] #main [data-ph-kind="link"]:is(.is-pointer-hover,.ph-keyboard) > .icon {transform:translateX(3px);}
+  body[data-page] .site-header [data-ph-kind="nav"]:is(.is-pointer-hover,.ph-keyboard),
+  body[data-page] .site-footer [data-ph-kind="nav"]:is(.is-pointer-hover,.ph-keyboard) {color:var(--ph-blue);}
+  body[data-page] .site-header .dropdown [data-ph-kind="nav"]:is(.is-pointer-hover,.ph-keyboard) {background-color:#eef4ff;}
+  body[data-page] #main .a-proof-strip > div:is(.is-pointer-hover,.ph-keyboard) {
+    background-color:#edf3ff; box-shadow:0 0 0 8px #edf3ff;
+  }
+  body[data-page] #main .a-proof-strip > div:is(.is-pointer-hover,.ph-keyboard) :is(b,.icon) {color:var(--ph-blue);}
+  body[data-page] #main .a-proof-strip > div:is(.is-pointer-hover,.ph-keyboard) > .icon {transform:translateY(-2px);}
+  /* Main-panel transitions also run on a hybrid-input PC. */
+  body[data-page] #main .a-console :is(.a-flow-icon,.a-console-summary,.a-console-row,.a-side-icons>.icon) {
+    transition:color 200ms ease,background-color 200ms ease,border-color 200ms ease,box-shadow 200ms ease,transform 200ms ease;
+  }
+  /* Tactic header / compact diagram navigation and keyboard feedback. */
+  body[data-page] #main .ph-keyboard:focus-visible {outline:3px solid #2458e8;outline-offset:4px;}
+  body[data-page] #main .pa-user:is(.is-pointer-hover,.ph-keyboard) {border-color:#8eb1f6;box-shadow:0 5px 17px rgba(36,88,232,.10);}
+}
+@media (prefers-reduced-motion:reduce) {
+  body[data-page] .ph-feedback,
+  body[data-page] .ph-feedback *,
+  body[data-page] .ph-feedback::before,
+  body[data-page] .ph-feedback::after {
+    transition:none !important; animation:none !important;
+  }
+  body[data-page] .ph-feedback:is(.is-pointer-hover,.ph-keyboard),
+  body[data-page] .ph-feedback:is(.is-pointer-hover,.ph-keyboard) :is(.icon,.card-icon,.a-flow-icon,.timeline-index,.aih-icon,.pa-node-icon,.pa-service-icon,.soc-report-icon,.platform-soc-report-icon) {transform:none !important;}
+}
+/* No focus/hover decorations should leak into a printed page. */
+@media print {
+  body[data-page] .ph-feedback {transition:none !important;animation:none !important;}
+}
+
+</style>
+
+<style id="plura-proof-strip-links">
+/* Full-item links; preserve the existing proof-strip layout and hover layer. */
+body[data-page="index.html"] #main .a-proof-strip > div {
+  position: relative;
+}
+body[data-page="index.html"] #main .a-proof-strip .a-proof-link {
+  position: static;
+  color: inherit;
+  text-decoration: none;
+}
+body[data-page="index.html"] #main .a-proof-strip .a-proof-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  cursor: pointer;
+}
+body[data-page="index.html"] #main .a-proof-strip .a-proof-link:focus-visible {
+  outline: none;
+}
+body[data-page="index.html"] #main .a-proof-strip .a-proof-link:focus-visible::after {
+  outline: 3px solid var(--accent, #2458e8);
+  outline-offset: 6px;
+}
+</style>
+<style id="plura-locale-en">
+html[lang="en"] { --font:"Noto Sans", Arial, sans-serif; }
+html[lang="en"] #main :is(h1,h2,h3,h4) { text-wrap:balance; }
+html[lang="en"] #main :is(p,li) { text-wrap:pretty; }
+#main :is(h1,h2,h3,h4,p,li,dt,dd,th,td,summary,.btn,.tab), .main-nav .dropdown a :is(strong,span) { overflow-wrap:anywhere; }
+#main :is(.btn,.tab,.cs-button,.cs-inline-link,.cs-kind,.pa-node-title,.pa-edr-badge,.soc-story-badge),
+.site-header .main-nav .dropdown a :is(strong,span), .site-footer.v71-footer .footer-resource-label { white-space:normal; }
+.site-header .main-nav .dropdown a { height:auto; }
+@media (min-width:1024px) and (max-width:1240px) {
+  .site-header .nav-inner, .site-header .main-nav { column-gap:clamp(9px,1.25vw,15px); }
+  .site-header .main-nav .nav-group>summary { font-size:13px; }
+}
+@media (max-width:600px) {
+  #main :is(.btn,.tab,.cs-button,.cs-inline-link,.soc-story-badge) { max-width:100%; height:auto; text-align:center; }
+  #main :is(.subhero h1,.section-title,.section-head h2,.final-cta h2,.a-contact h2,.lead) br { display:none; }
+}
+#main .a-hero .a-statement { overflow-wrap:normal; word-break:normal; }
+#main .a-hero .a-statement span { max-width:100%; }
+body[data-page="index.html"] #threats .evidence-row > .row-stage, #main .evidence-row .row-stage { white-space:normal; overflow-wrap:anywhere; min-width:0; line-height:1.45; }
+#main :is(.arch-data,.arch-results,.threat-tabs) :is(span,b,button), #main :is(.arch-data,.arch-results,.threat-tabs)>* { white-space:normal; overflow-wrap:anywhere; min-width:0; }
+@media(max-width:600px) { #main .a-hero .a-statement { font-size:clamp(28px,8.1vw,43px); } }
+</style>
+</head>
+<body data-page="index.html" data-website-version="7.1">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="site-header" data-include-path="./p_header.html" data-include-kind="header" data-nav-current=""><noscript><div class="wrap nav-inner"><a class="brand" href="index.html">PLURA</a><a href="p_header.html">View full menu</a></div></noscript></div>
+<main class="v71-home" id="main" tabindex="-1"><section class="a-hero"><div class="wrap"><div class="a-hero-grid"><div class="a-copy"><p class="a-category">One security platform for AI-driven threats</p><h1>PLURA-XDR</h1><p class="a-statement">Fight AI attacks <br/><span>with AI.</span></p><p class="lead">AI analyzes security data from web apps, servers and PCs. <br/>Combine ATT&amp;CK detection, credential stuffing defense <br/>and Zero Trust with expert SOC support.</p><div class="button-row"><a class="btn btn-primary" href="contact.html">Talk to our team<svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a><a class="btn btn-secondary" href="#threats">See how it works<svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="m10 8 6 4-6 4V8Z"></path></svg></a></div><div class="hero-footnote"><span><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg>MITRE ATT&amp;CK detection</span><span><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg>Credential stuffing defense</span><span><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg>AI defense and SOC</span><span><a href="#zero-trust"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg>Continuous verification for Zero Trust</a></span></div></div><div class="a-visual"><div class="a-console"><div class="a-console-head"><span class="console-brand">PLURA-XDR</span><span class="tag">Example configuration</span></div><div class="a-console-body"><aside aria-hidden="true" class="a-side-icons"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5m-18 5 9 5 9-5"></path></svg><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M2 12h5l3-8 4 16 3-8h5"></path></svg><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H6V3h1Zm7 0v5h5M9 12h6M9 16h6"></path></svg><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"></circle><path d="M3 21v-3a6 6 0 0 1 12 0v3m2-15a3 3 0 0 1 0 6m4 9v-3a5 5 0 0 0-4-5"></path></svg></aside><div class="a-console-main"><div class="a-panel-meta"><span class="mono">ATT&amp;CK / AI ANALYSIS</span><span class="tag a-alert-tag">Review needed</span></div><h2>Turn attacker behavior into evidence.</h2><p class="caption">Map detections to MITRE ATT&amp;CK and analyze them with AI.</p><div class="a-flow"><div class="a-flow-step"><div class="a-flow-icon"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="4"></rect><path d="M3 9h18M7 6.5h.01M10 6.5h.01m-1 6-2 2 2 2m6-4 2 2-2 2"></path></svg></div><b>Web request</b><small>WEB</small></div><div class="a-flow-step"><div class="a-flow-icon"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><rect height="13" rx="2" width="18" x="3" y="3"></rect><path d="M8 21h8m-6-5v5m4-5v5M7 7h4m-4 4h8"></path></svg></div><b>Server activity</b><small>HOST</small></div><div class="a-flow-step"><div class="a-flow-icon"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H6V3h1Zm7 0v5h5M9 12h6M9 16h6"></path></svg></div><b>AI analysis</b><small>AI</small></div><div class="a-flow-step"><div class="a-flow-icon"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"></circle><path d="M3 21v-3a6 6 0 0 1 12 0v3m2-15a3 3 0 0 1 0 6m4 9v-3a5 5 0 0 0-4-5"></path></svg></div><b>Response and monitoring</b><small>SOC</small></div></div><div class="a-console-table"><div class="a-console-row"><span>WEB</span><div><strong>Inspect login and web attack payloads</strong><small>Requests, responses and account IDs</small></div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></svg></div><div class="a-console-row"><span>HOST</span><div><strong>ATT&amp;CK-based behavioral detection</strong><small>T1505.003 · Signs of web shell execution</small></div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></svg></div><div class="a-console-row"><span>SOC</span><div><strong>Evidence behind AI analysis and response history</strong><small>Policy-based blocking and SOC review</small></div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></svg></div></div><div class="a-console-summary"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><rect height="12" rx="3" width="12" x="6" y="6"></rect><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4M18 9h4m-4 6h4"></path><path d="M9 13.5v-3a1.5 1.5 0 0 1 3 0v3m-3-1.5h3m3-3v4.5"></path></svg><div><b>Analyze with AI and coordinate your response</b><p>Use detection evidence to guide blocking, isolation and SOC review.</p></div></div></div></div></div><p class="sample-note">This example illustrates the service. The actual product interface differs.</p></div></div><div aria-label="PLURA-XDR detection, analysis and monitoring capabilities" class="a-proof-strip"><div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5m-18 5 9 5 9-5"></path></svg><div><b><a class="a-proof-link" href="mitreattack.html">MITRE ATT&amp;CK detection</a></b><p>Map behavior and evidence to techniques</p></div></div><div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><rect height="12" rx="3" width="12" x="6" y="6"></rect><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4M18 9h4m-4 6h4"></path><path d="M9 13.5v-3a1.5 1.5 0 0 1 3 0v3m-3-1.5h3m3-3v4.5"></path></svg><div><b><a class="a-proof-link" href="underattack.html">Credential stuffing</a></b><p>Analyze sign-ins and block attacks</p></div></div><div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m12 3 8 3v5c0 5-3 8-8 10-5-2-8-5-8-10V6l8-3Z"></path><path d="m8 12 3 3 5-6"></path></svg><div><b><a class="a-proof-link" href="zta.html">Zero Trust</a></b><p>Visibility, analysis and response</p></div></div><div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"></circle><path d="M3 21v-3a6 6 0 0 1 12 0v3m2-15a3 3 0 0 1 0 6m4 9v-3a5 5 0 0 0-4-5"></path></svg><div><b><a class="a-proof-link" href="platform_soc.html">Managed SOC</a></b><p>Review, respond and refine</p></div></div></div></div></section><section class="section" id="platform"><div class="wrap"><div class="a-platform-head"><div><p class="eyebrow">FOUR CORE CAPABILITIES / ONE PLATFORM</p><h2 class="section-title">Detect the attack. <br/>Bring AI to your defense.</h2></div><p class="lead">Combine MITRE ATT&amp;CK, account protection and AI defense <br/>with Zero Trust operations.</p></div><div class="a-value-grid a-value-grid--four"><article class="a-value-card"><div class="a-value-top"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5m-18 5 9 5 9-5"></path></svg><span>01 / MITRE ATT&amp;CK</span></div><h3><a href="mitreattack.html">MITRE ATT&amp;CK <br/>detection</a></h3><p>Analyze process, file and account activity on servers and PCs. Map the evidence to tactics and techniques to trace web shell execution and the attack path.</p><div class="a-feature-inline"><span>Behavioral detection</span><span>Technique IDs</span><span>Web shell analysis</span></div><a class="text-link home-detail-link" href="mitreattack.html">Explore ATT&amp;CK detection <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></article><article class="a-value-card"><div class="a-value-top"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><rect height="12" rx="3" width="12" x="6" y="6"></rect><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4M18 9h4m-4 6h4"></path><path d="M9 13.5v-3a1.5 1.5 0 0 1 3 0v3m-3-1.5h3m3-3v4.5"></path></svg><span>02 / CREDENTIAL STUFFING</span></div><h3><a href="underattack.html">Credential stuffing <br/>defense</a></h3><p>Match account identifiers in login request bodies with responses, retry counts and session activity. Detect account takeover attempts and block them according to policy.</p><div class="a-feature-inline"><span>Request body</span><span>Session analysis</span><span>Detection and blocking</span></div><a class="text-link home-detail-link" href="underattack.html">Explore credential stuffing defense <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></article><article class="a-value-card"><div class="a-value-top"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m12 3 8 3v5c0 5-3 8-8 10-5-2-8-5-8-10V6l8-3Z"></path><path d="m8 12 3 3 5-6"></path></svg><span>03 / AI-POWERED DEFENSE</span></div><h3><a href="ai.html">Fight AI attacks <br/>with AI</a></h3><p>AI analyzes signs of attack across web apps and hosts. See how variants evade detection, then block threats, isolate hosts or bring in SOC analysts.</p><div class="a-feature-inline"><span>AI analysis</span><span>Coordinated response</span><span>SOC experts</span></div><a class="text-link home-detail-link" href="ai.html">How AI counters AI attacks <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></article><article class="a-value-card"><div class="a-value-top"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6l8-3Z"></path><path d="m8 12 3 3 5-6"></path></svg><span>04 / ZERO TRUST</span></div><h3><a href="zta.html">Zero Trust <br/>operations</a></h3><p>Correlate network and host activity in SIEM and act through SOAR. Continuously assess security posture and behavior to guide policy-based response.</p><div class="a-feature-inline"><span>Hosts and networks</span><span>SIEM</span><span>SOAR</span></div><a class="text-link home-detail-link" href="zta.html">Explore Zero Trust coverage <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></article></div></div></section><section aria-labelledby="zero-trust-title" class="section a-zero-trust" id="zero-trust"><div class="wrap"><div class="zt-section-head"><div><p class="eyebrow">ZERO TRUST / VISIBILITY TO RESPONSE</p><h2 class="section-title" id="zero-trust-title">Continuous verification for Zero Trust. <br/><span>Bring visibility, analysis and response together.</span></h2><p class="lead">Verify continuously with network and host visibility, <br/>SIEM correlation and policy-based response through SOAR.</p></div><div aria-label="Zero Trust workflow from visibility and risk analysis to policy-based response" class="zt-count"><p>NIST SP 800-207</p><div aria-hidden="true"><b>Gain visibility <br/>↓<br/>Assess risk <br/>↓<br/>Policy-based response</b></div><b>Make continuous verification part of daily operations</b></div></div><div class="zt-support-grid"><article class="zt-support-card"><div class="zt-support-icon"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><rect height="5" rx="1" width="6" x="9" y="3"></rect><rect height="5" rx="1" width="6" x="2" y="16"></rect><rect height="5" rx="1" width="6" x="16" y="16"></rect><path d="M12 8v4M5 16v-4h14v4"></path></svg></div><h3>Network and environment</h3><p class="zt-product">WAF and network logs</p><p>Analyze web requests, responses and connection logs to spot attacks and trace access.</p><a class="text-link" href="platform_waf.html">Explore features <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></article><article class="zt-support-card"><div class="zt-support-icon"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><rect height="13" rx="2" width="18" x="3" y="3"></rect><path d="M8 21h8m-6-5v5m4-5v5M7 8h4m-4 3h7"></path></svg></div><h3>Devices and hosts</h3><p class="zt-product">EDR · VAS · Forensic</p><p>Check processes, account activity, file operations and security posture on servers and PCs.</p><a class="text-link" href="platform_edr.html">Explore features <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></article><article class="zt-support-card"><div class="zt-support-icon"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 3v18h17M8 16v-4m5 4V8m5 8V5"></path></svg></div><h3>Visibility and analytics</h3><p class="zt-product">SIEM and AI correlation</p><p>Link logs from different sources to a single incident for continuous verification.</p><a class="text-link" href="platform_siem.html">Explore features <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></article><article class="zt-support-card"><div class="zt-support-icon"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m13 2-8 12h6l-1 8 9-13h-6l1-7Z"></path></svg></div><h3>Automation and orchestration</h3><p class="zt-product">SOAR and policy-based response</p><p>Trigger authorized blocking, isolation and notifications. Record each action.</p><a class="text-link" href="platform_soar.html">Explore features <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></article></div><div class="zt-section-bottom"><p>These four product categories illustrate how PLURA supports principles in NIST SP 800-207. They are not official NIST categories and imply neither full implementation nor certification. Coverage varies by configuration and policy.</p><a class="text-link" href="zta.html">See how PLURA supports NIST principles <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></div></div></section><section class="section threats-section" id="threats"><div class="wrap"><div class="threats-heading"><div><p class="eyebrow">FROM ALERT TO EVIDENCE</p><h2 class="section-title">Follow the attack <br/>beyond the first alert.</h2></div><p class="lead">What happened? How much can you verify? <br/>See the evidence behind each decision and action.</p></div><div class="threat-explorer" data-tabs=""><div aria-label="Threat response scenarios" class="threat-tabs" role="tablist"><button aria-controls="panel-A-web" aria-selected="true" id="tab-A-web" role="tab" tabindex="0"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="4"></rect><path d="M3 9h18M7 6.5h.01M10 6.5h.01m-1 6-2 2 2 2m6-4 2 2-2 2"></path></svg><span>Web attacks and web shells</span><svg aria-hidden="true" class="icon tab-end" focusable="false" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></svg></button><button aria-controls="panel-A-identity" aria-selected="false" id="tab-A-identity" role="tab" tabindex="-1"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"></circle><path d="M4 22v-3a8 8 0 0 1 16 0v3"></path></svg><span>Credential stuffing</span><svg aria-hidden="true" class="icon tab-end" focusable="false" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></svg></button><button aria-controls="panel-A-data" aria-selected="false" id="tab-A-data" role="tab" tabindex="-1"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"></ellipse><path d="M4 5v7c0 4 16 4 16 0V5M4 12v7c0 4 16 4 16 0v-7"></path></svg><span>Data exfiltration</span><svg aria-hidden="true" class="icon tab-end" focusable="false" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></svg></button><button aria-controls="panel-A-zero" aria-selected="false" id="tab-A-zero" role="tab" tabindex="-1"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle><path d="m12 12 7-7"></path></svg><span>AI and zero-day attacks</span><svg aria-hidden="true" class="icon tab-end" focusable="false" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></svg></button></div><div class="threat-panels"><div aria-labelledby="tab-A-web" class="threat-panel" id="panel-A-web" role="tabpanel" tabindex="0"><div class="threat-panel-top"><span class="mono">WEB ATTACK</span><span class="tag sample-tag">Example scenario</span></div><h3>What happened on the server after the web attack?</h3><p class="threat-desc">Correlate web traffic with ATT&amp;CK-based EDR detections to look for web shell execution and signs of server compromise.</p><div class="evidence-rows"><div class="evidence-row"><span class="row-stage">Raw data</span><div><strong>Web request and response bodies</strong><p>Inspect suspicious requests and responses</p></div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></div><div class="evidence-row"><span class="row-stage">Evidence</span><div><strong>EDR detections and signs of web shell execution</strong><p>Map process and file activity to ATT&amp;CK techniques</p></div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></div><div class="evidence-row"><span class="row-stage">Response &amp; SOC</span><div><strong>Policy-based actions and incident review</strong><p>Review the evidence and act within approved limits</p></div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></div></div><div class="threat-route"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m10 14 4-4m-5 6-2 2a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m2 0 2-2a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0"></path></svg><span>Alert → Check server activity → Review evidence → Respond</span></div><a class="text-link home-detail-link" href="web-attack.html">Explore the response workflow <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></div><div aria-labelledby="tab-A-identity" class="threat-panel" hidden="" id="panel-A-identity" role="tabpanel" tabindex="0"><div class="threat-panel-top"><span class="mono">CREDENTIAL STUFFING / T1110.004</span><span class="tag sample-tag">Example scenario</span></div><h3>Spot credential stuffing hidden in routine sign-ins.</h3><p class="threat-desc">Link account identifiers in request bodies to login outcomes, repeated attempts and session activity to detect automated takeover attempts.</p><div class="evidence-rows"><div class="evidence-row"><span class="row-stage">Raw data</span><div><strong>Login request body, account and IP</strong><p>Check account IDs, attempt counts and timing</p></div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></div><div class="evidence-row"><span class="row-stage">Evidence</span><div><strong>Login results and subsequent sessions</strong><p>Analyze success and failure criteria and access patterns</p></div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></div><div class="evidence-row"><span class="row-stage">Response &amp; SOC</span><div><strong>Dedicated filters and policy-based blocking</strong><p>Block attempts and assess related activity and impact</p></div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></div></div><div class="threat-route"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m10 14 4-4m-5 6-2 2a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m2 0 2-2a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0"></path></svg><span>Inspect body → Analyze retries and sessions → Detect → Block by policy</span></div><a class="text-link home-detail-link" href="underattack.html">See how to stop credential stuffing <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></div><div aria-labelledby="tab-A-data" class="threat-panel" hidden="" id="panel-A-data" role="tabpanel" tabindex="0"><div class="threat-panel-top"><span class="mono">DATA EXPOSURE</span><span class="tag sample-tag">Example scenario</span></div><h3>Verify a suspected data leak.</h3><p class="threat-desc">Correlate data requests, responses and host activity to identify signs of exposure and determine what you can confirm.</p><div class="evidence-rows"><div class="evidence-row"><span class="row-stage">Raw data</span><div><strong>Requests, responses and data access</strong><p>Look for unusual requests and signs of exposure</p></div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></div><div class="evidence-row"><span class="row-stage">Evidence</span><div><strong>Transfers, accounts and hosts</strong><p>Review related accounts, processes and outbound connections</p></div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></div><div class="evidence-row"><span class="row-stage">Response &amp; SOC</span><div><strong>Extent of exposure and actions taken</strong><p>Report confirmed facts and open questions separately</p></div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></div></div><div class="threat-route"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m10 14 4-4m-5 6-2 2a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m2 0 2-2a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0"></path></svg><span>Check access → Analyze transfers → Assess scope → Report</span></div><a class="text-link home-detail-link" href="data-exfiltration.html">Explore the response workflow <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></div><div aria-labelledby="tab-A-zero" class="threat-panel" hidden="" id="panel-A-zero" role="tabpanel" tabindex="0"><div class="threat-panel-top"><span class="mono">AI DEFENSE / UNKNOWN THREATS</span><span class="tag sample-tag">Example scenario</span></div><h3>Fight AI attacks with AI. Verify the evidence.</h3><p class="threat-desc">Detect signs of zero-days and attacks that AI automates or modifies. AI analyzes web payloads and host activity to guide policy-based action.</p><div class="evidence-rows"><div class="evidence-row"><span class="row-stage">Raw data</span><div><strong>Web payloads and host activity</strong><p>Inspect requests, execution traces and file changes</p></div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></div><div class="evidence-row"><span class="row-stage">Evidence</span><div><strong>AI analysis and ATT&amp;CK correlation</strong><p>Use evidence to assess intent and related activity</p></div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></div><div class="evidence-row"><span class="row-stage">Response &amp; SOC</span><div><strong>Review and authorized actions</strong><p>Check the evidence behind the AI assessment and act on policy</p></div><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg></div></div><div class="threat-route"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m10 14 4-4m-5 6-2 2a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m2 0 2-2a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0"></path></svg><span>Observe → Correlate → Review evidence → Respond by policy</span></div><a class="text-link home-detail-link" href="zero-day.html">Explore the response workflow <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></div></div></div><p class="sample-note">These examples illustrate the service. Collection, analysis and response depend on your configuration and policies.</p></div></section><section class="section a-soc" id="soc"><div class="wrap a-soc-grid"><div><p class="eyebrow">PLURA-XDR + SOC</p><h2 class="section-title">AI detection and response, <br/>backed by SOC analysts.</h2><p class="lead">Take the next step after an alert. <br/>Our analysts review the evidence, respond according to policy, report findings to you and track improvements.</p><div class="button-row"><a class="btn btn-light" href="contact.html">Talk to our SOC team<svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></div><p class="a-soc-note">We agree on coverage hours, response authority and reporting scope during onboarding.</p></div><div class="a-report"><div class="a-report-top"><b>PLURA-XDR + SOC</b><span>Sample report</span></div><h3>A clear record <br/>of every decision.</h3><p>Get the context you need to make decisions.</p><div class="a-report-line"><span>01</span><div><strong>What informed the decision?</strong><p>Relevant logs, attack context and scope of verification</p></div></div><div class="a-report-line"><span>02</span><div><strong>What action did we take?</strong><p>Policies, approvals and outcomes</p></div></div><div class="a-report-line"><span>03</span><div><strong>What needs to improve?</strong><p>Recommendations and follow-up checks</p></div></div><div class="a-report-foot"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m10 14 4-4m-5 6-2 2a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0m2 0 2-2a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0"></path></svg>Detection evidence, response history and next steps</div></div></div></section><section class="section resource-section" id="resources"><div class="wrap"><div class="resources-head"><div><p class="eyebrow">EXPLORE PLURA</p><h2 class="section-title">See for yourself.</h2></div><p class="lead">Explore our documentation and customer stories.</p></div><div class="resources-grid"><a class="resource-link" href="https://docs.plura.io/en/" rel="noopener noreferrer" target="_blank"><span class="resource-kicker">01 / DOCUMENTATION</span><h3>Platform <br/>documentation</h3><p>Explore features, installation and day-to-day operations.</p><span class="resource-bottom">Read the documentation <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4 10 14M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"></path></svg></span><span class="sr-only">New tab</span></a><a class="resource-link" href="customer.html"><span class="resource-kicker">02 / CUSTOMER STORIES</span><h3>Trusted by <br/>our customers.</h3><p>Meet the organizations that chose PLURA and hear what they have to say.</p><span class="resource-bottom">Explore case studies <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"></path></svg></span></a><a class="resource-link" href="https://blog.plura.io/en/" rel="noopener noreferrer" target="_blank"><span class="resource-kicker">03 / SECURITY INSIGHTS</span><h3>Insights for <br/>security teams</h3><p>Explore attack analysis and security technology.</p><span class="resource-bottom">Read the technical blog <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4 10 14M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"></path></svg></span><span class="sr-only">New tab</span></a></div></div></section><section class="a-contact" id="contact"><div class="wrap"><div><h2>Fight AI attacks with AI. <br/>Get started with PLURA-XDR.</h2><p>We’ll help you choose a deployment that fits your assets and operations.</p></div><div class="a-contact-right"><a class="btn btn-primary" href="contact.html">Talk to our team<svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4 10 14M10 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"></path></svg></a><br/><a class="text-link" href="mailto:plura@qubitsec.com?subject=PLURA-XDR%20%2B%20SOC%20%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98">Email us <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="m3 6 9 7 9-7"></path></svg></a><p class="contact-note">Talk to us about what you need to protect and how you operate.</p></div></div></section></main>
+<div data-include-path="./p_footer.html" data-include-kind="footer"><noscript><div class="wrap"><a href="p_footer.html">View footer links</a></div></noscript></div>
+<button aria-label="Back to top" class="top-button" hidden="" id="back-top" type="button"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"></path></svg></button>
+<dialog aria-labelledby="dialog-title" class="image-dialog" id="image-dialog"><div class="dialog-head"><p id="dialog-title">Product screenshot</p><button aria-label="Close enlarged view" class="dialog-close" type="button"><svg aria-hidden="true" class="icon" focusable="false" height="24" viewBox="0 0 24 24" width="24"><path d="m6 6 12 12M6 18 18 6"></path></svg></button></div><img alt="Public PLURA resources" decoding="async" loading="lazy"/></dialog>
+<noscript><div class="noscript-note wrap">JavaScript is off. You can still open individual pages. Enable JavaScript to switch tabs, search resources or draft an inquiry.</div></noscript>
+
+<script id="plura-site-hover-script" data-build="20260919-all-1">
+/* PLURA v7.1 / Site-wide hover layer / 20260919-all-1
+ * Visual state only: never opens links, submits forms, or changes selection.
+ * A real mouse (or hovering pen) works even when the primary input is touch.
+ * No external dependency, network request, storage, or animation loop.
+ */
+(function () {
+  'use strict';
+  function init() {
+    var main = document.getElementById('main');
+    if (!main || main.hasAttribute('data-plura-all-hover-ready')) return;
+    var groups = [
+  {
+    "selector": ".a-hero .a-visual > .a-console,\n.a-hero .a-visual > .a-console .a-console-row,\n.a-hero .a-visual > .a-console .a-console-summary,\n.a-hero .a-visual > .a-console .a-flow-step,\n.a-hero .a-visual > .a-console .a-side-icons > .icon,\n.a-value-card,\n.a-value-card h3 a,\n.btn,\n.btn-primary,\n.btn-secondary,\n.footer-col a,\n.footer-info a,\n.footer-languages a,\n.footer-legal a,\n.main-nav .dropdown a,\n.main-nav a,\n.nav-group>summary,\n.resource-link,\n.text-link,\n.threat-tabs button,\n.v71-home .hero-footnote a"
+  },
+  {
+    "selector": "#main :is(.card,.plan-card,.threat-card,.resource-card,.resource-link,.a-value-card,.zt-support-card,.zt-model-item,.zt-detail-card,.soc-report-card,.platform-soc-report-card,.certificate-card,.quote-card,.contact-simple__card,.arch-step)",
+    "kind": "card"
+  },
+  {
+    "selector": "#main :is(.subhero-aside:not(.platform-architecture):not(.hm-card):not(.ai-harness-aside),.analysis-board,.report-preview,.a-report,.a-console,.definition-box,.zt-count)",
+    "kind": "panel"
+  },
+  {
+    "selector": "#main :is(.large-step,.timeline-step,.feature-line,.evidence-row,.report-line,.analysis-row,.a-report-line), #main .zt-workflow > article",
+    "kind": "row"
+  },
+  {
+    "selector": "#main :is(.tab,.filter-btn), #main .threat-tabs button",
+    "kind": "tab"
+  },
+  {
+    "selector": "body[data-page] .btn",
+    "kind": "button"
+  },
+  {
+    "selector": "#main :is(.text-link,.feature-chips a,.local-nav a,.am-reference,.am-detail-link), #main .hm-footer>a",
+    "kind": "link"
+  },
+  {
+    "selector": "body[data-page] .site-header :is(.nav-group>summary,.dropdown a,.login-link), body[data-page] .site-footer a",
+    "kind": "nav"
+  },
+  {
+    "selector": "#main .a-proof-strip > div",
+    "kind": "proof"
+  }
+];
+    var nodes = [], known = new Set();
+    groups.forEach(function (group) {
+      document.querySelectorAll(group.selector).forEach(function (node) {
+        // Keep semantic roles and tabindex unchanged. Read-only cards stay read-only.
+        if (group.kind) node.setAttribute('data-ph-kind', group.kind);
+        if (!known.has(node)) { nodes.push(node); known.add(node); }
+      });
+    });
+    var keyboard = false;
+    function acceptsHover(event) {
+      return event.pointerType === 'mouse' ||
+        (event.pointerType === 'pen' && event.buttons === 0);
+    }
+    function disabled(node) {
+      return node.matches(':disabled, [aria-disabled="true"]');
+    }
+    function clearMouse() {
+      nodes.forEach(function (node) { node.classList.remove('is-pointer-hover'); });
+    }
+    function clearFocus() {
+      nodes.forEach(function (node) { node.classList.remove('ph-keyboard'); });
+    }
+    nodes.forEach(function (node) {
+      node.setAttribute('data-ph-managed', '');
+      // Move colour/background only. The browser keeps the original layout.
+      node.classList.add('ph-feedback');
+      function update(event) {
+        var on = acceptsHover(event) && !disabled(node);
+        if (node.classList.contains('is-pointer-hover') !== on) {
+          node.classList.toggle('is-pointer-hover', on);
+        }
+      }
+      function clear() { node.classList.remove('is-pointer-hover'); }
+      if (window.PointerEvent) {
+        node.addEventListener('pointerenter', update);
+        node.addEventListener('pointermove', update, {passive: true});
+        node.addEventListener('pointerleave', clear);
+        node.addEventListener('pointercancel', clear);
+      } else {
+        // Fallback for an older browser; ignore compatibility mouse events after touch.
+        node.addEventListener('mouseenter', function () {
+          if (Date.now() >= ignoreMouseUntil && !disabled(node)) node.classList.add('is-pointer-hover');
+        });
+        node.addEventListener('mouseleave', clear);
+      }
+    });
+    var ignoreMouseUntil = 0;
+    function directInput(event) {
+      keyboard = false;
+      clearFocus();
+      if (event.type === 'touchstart' || event.pointerType === 'touch') {
+        ignoreMouseUntil = Date.now() + 800;
+        clearMouse();
+      }
+    }
+    document.addEventListener(window.PointerEvent ? 'pointerdown' : 'mousedown', directInput, {passive: true, capture: true});
+    if (!window.PointerEvent) document.addEventListener('touchstart', directInput, {passive: true, capture: true});
+    document.addEventListener('keydown', function (event) {
+      if (['Tab','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Home','End'].indexOf(event.key) >= 0) keyboard = true;
+    }, true);
+    document.addEventListener('focusin', function (event) {
+      clearFocus();
+      var visible = false;
+      try { visible = event.target.matches(':focus-visible'); } catch (_) {}
+      if (!keyboard && !visible) return;
+      nodes.forEach(function (node) {
+        if (!disabled(node) && (node === event.target || node.contains(event.target))) node.classList.add('ph-keyboard');
+      });
+    });
+    document.addEventListener('focusout', function (event) {
+      nodes.forEach(function (node) {
+        if (!event.relatedTarget || !node.contains(event.relatedTarget)) node.classList.remove('ph-keyboard');
+      });
+    });
+    function clearAll() { clearMouse(); clearFocus(); }
+    window.addEventListener('blur', clearAll);
+    window.addEventListener('pagehide', clearAll);
+    document.addEventListener('visibilitychange', function () { if (document.hidden) clearAll(); });
+    document.documentElement.setAttribute('data-plura-all-hover-ready', '20260919-all-1');
+    main.setAttribute('data-plura-all-hover-ready', '20260919-all-1');
+    main.setAttribute('data-plura-hover-targets', String(nodes.length));
+  }
+  // Bind hover only after the common header/footer and the unchanged site.js are ready.
+  function startAfterSharedLayout() {
+    if (window.PLURA_INCLUDES_READY) window.PLURA_INCLUDES_READY.then(init);
+    else init();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', startAfterSharedLayout, {once:true});
+  else startAfterSharedLayout();
+}());
+
+</script>
+</body>
+</html>
