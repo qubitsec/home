@@ -1,0 +1,164 @@
+<header class="site-header">
+<style id="plura-login-versions-style">
+/* Login selector only. Kept inside the header so include.js retains this style.
+   No inline handlers or scripts: include.js rejects scripts in layout fragments.
+   Native details supports click/tap/keyboard; desktop hover adds the V6/V5 tray. */
+.site-header #plura-login-desktop {
+  position: relative;
+  display: block;
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.site-header #plura-login-desktop > .plura-login-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 76px;
+  min-height: 40px;
+  margin: 0;
+  padding: 0 18px;
+  border: 1px solid #1d3663;
+  border-radius: 5px;
+  background: #1d3663;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+  list-style: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color .18s ease, border-color .18s ease;
+}
+.site-header #plura-login-desktop > .plura-login-trigger::-webkit-details-marker { display: none; }
+.site-header #plura-login-desktop > .plura-login-trigger::marker { content: ""; }
+.site-header #plura-login-desktop[open] > .plura-login-trigger {
+  background: #183057;
+  border-color: #183057;
+  color: #fff;
+}
+.site-header #plura-login-desktop > .plura-login-options {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  right: auto;
+  z-index: 80;
+  display: none;
+  grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr);
+  align-items: center;
+  width: 152px;
+  max-width: calc(100vw - 32px);
+  margin: 0;
+  padding: 6px;
+  border: 1px solid #d9e2f2;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(20, 37, 75, .16);
+  color: #15213a;
+  transform: translateX(-50%);
+}
+/* The tray touches the trigger: there is no dead hover gap. */
+.site-header #plura-login-desktop[open] > .plura-login-options { display: grid; }
+.site-header .plura-login-options > a,
+.site-header .plura-mobile-login-options > a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 36px;
+  margin: 0;
+  padding: 7px 10px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: #15213a;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color .18s ease, background-color .18s ease;
+}
+.site-header .plura-login-separator {
+  display: block;
+  width: 1px;
+  height: 16px;
+  margin: 0;
+  padding: 0;
+  background: #ccd7e9;
+}
+.site-header #plura-login-desktop > .plura-login-trigger:focus-visible,
+.site-header .plura-login-options > a:focus-visible,
+.site-header .plura-mobile-login-options > a:focus-visible {
+  outline: 3px solid #2458e8;
+  outline-offset: 3px;
+}
+.site-header .main-nav > .plura-mobile-logins { display: none; }
+@media (any-hover: hover) {
+  /* Modern browsers hide closed details content with content-visibility. */
+  .site-header #plura-login-desktop:hover::details-content { content-visibility: visible; }
+  .site-header #plura-login-desktop:hover > .plura-login-options { display: grid; }
+  .site-header #plura-login-desktop:hover > .plura-login-trigger {
+    background: #244778;
+    border-color: #244778;
+    color: #fff;
+  }
+  .site-header .plura-login-options > a:hover,
+  .site-header .plura-mobile-login-options > a:hover {
+    background: #eef3ff;
+    color: #2458e8;
+  }
+}
+@media (max-width: 1023px) {
+  .site-header #plura-login-desktop { display: none; }
+  .site-header .main-nav > .plura-mobile-logins {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 18px 0 0;
+    color: #52647f;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .site-header .plura-mobile-login-options {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 1px minmax(0, 1fr);
+    align-items: center;
+    min-width: 152px;
+    padding: 4px;
+    border: 1px solid #d9e2f2;
+    border-radius: 8px;
+    background: #f7f9fd;
+  }
+  .site-header .plura-mobile-login-options > a { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-header #plura-login-desktop > .plura-login-trigger,
+  .site-header .plura-login-options > a,
+  .site-header .plura-mobile-login-options > a { transition: none; }
+}
+</style>
+<div class="wrap nav-inner">
+<a aria-label="PLURA ホーム" class="brand" href="index.html"><img alt="PLURA" height="68" src="../res/images/logo_over.png" width="230"/><span class="brand-label">SECURITY<br/>PLATFORM</span></a>
+<nav aria-label="メインメニュー" class="main-nav" id="primary-nav"><details class="nav-group"><summary>PLURA-XDR<svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="dropdown"><p class="dropdown-title">ONE INTEGRATED PLATFORM</p><a href="platform_xdr.html"><strong>プラットフォーム概要</strong><span>ログの収集から対応まで</span></a><a href="ai.html"><strong>AI分析と対応</strong><span>AIによる攻撃にAIで対抗</span></a><a href="mitreattack.html"><strong>MITRE ATT&amp;CKに基づく検知</strong><span>挙動、テクニックID、攻撃の流れ</span></a><a href="zta.html"><strong>ゼロトラスト</strong><span>継続的な検証と分析、ポリシーに基づく対応</span></a><a href="platform.html"><strong>統合セキュリティ機能</strong><span>WAF · EDR · SIEM · SOAR · Forensic</span></a></div></details><details class="nav-group"><summary>AI SOC<svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="dropdown"><p class="dropdown-title">PLURA-XDR + SOC</p><a href="platform_soc.html"><strong>PLURA-XDR + SOC</strong><span>PLURA-XDRと専門チームによる監視</span></a><a href="soc-operation.html"><strong>SOCの運用体制</strong><span>調査、対応、報告、改善</span></a></div></details><details class="nav-group"><summary>脅威対策<svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="dropdown"><p class="dropdown-title">THREAT-LED DEFENSE</p><a href="threats.html"><strong>脅威対策の概要</strong><span>攻撃の全体像を把握</span></a><a href="web-attack.html"><strong>Web攻撃とWebシェル</strong><span>Webリクエストからサーバー内の挙動まで</span></a><a href="underattack.html"><strong>リスト型攻撃</strong><span>アカウント乗っ取りの検知とログイン保護</span></a><a href="data-exfiltration.html"><strong>情報漏えい</strong><span>漏えいの兆候と判断の根拠</span></a><a href="ransomware.html"><strong>ランサムウェア</strong><span>挙動の変化を捉え、被害の拡大を防止</span></a><a href="zero-day.html"><strong>ゼロデイ攻撃と検知回避</strong><span>AIで亜種や検知回避に対応</span></a></div></details><details class="nav-group"><summary>導入事例・資料<svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="dropdown"><p class="dropdown-title">EVIDENCE &amp; INSIGHTS</p><a href="customer.html"><strong>導入企業</strong><span>PLURAをご利用のお客様</span></a><a href="casestudy.html"><strong>導入事例</strong><span>攻撃の種類や環境別に見る対応事例</span></a><a href="video.html"><strong>動画・資料</strong><span>動画、ドキュメント、チェックリスト</span></a><a href="ad.html"><strong>ラジオCM・新聞広告</strong><span>CM音源と放送情報</span></a><a href="trust.html"><strong>技術と信頼性</strong><span>技術の仕組みと検証方法</span></a></div></details><details class="nav-group"><summary>導入のご案内<svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></summary><div class="dropdown"><p class="dropdown-title">BUILD YOUR SECURITY OPERATIONS</p><a href="adoption.html"><strong>運用形態と導入の流れ</strong><span>自社運用と監視サービスの比較</span></a><a href="license.html"><strong>ライセンス別の機能</strong><span>プラン別の機能とログの閲覧期間</span></a><a href="campaign-poc.html"><strong>有償PoCキャンペーン</strong><span>導入時に検証費用を充当</span></a><a href="contact.html"><strong>導入のご相談</strong><span>お客様の環境に合わせた導入設計</span></a></div></details><div class="plura-mobile-logins" role="group" aria-label="ログインするバージョンを選択">
+  <span>サービスへのログイン</span>
+  <div class="plura-mobile-login-options">
+    <a href="https://xdr.plura.io/auth/login" target="_blank" rel="noopener noreferrer" aria-label="V6にログイン（新しいタブで開く）">V6</a>
+    <span class="plura-login-separator" aria-hidden="true"></span>
+    <a href="https://siem.plura.io/login" target="_blank" rel="noopener noreferrer" aria-label="V5にログイン（新しいタブで開く）">V5</a>
+  </div>
+</div></nav>
+<div class="header-actions"><details class="nav-group plura-login-select" id="plura-login-desktop">
+  <summary class="login-link plura-login-trigger" aria-label="バージョンを選択">ログイン</summary>
+  <div class="plura-login-options" role="group" aria-label="バージョンを選択">
+    <a href="https://xdr.plura.io/auth/login" target="_blank" rel="noopener noreferrer" aria-label="V6にログイン（新しいタブで開く）">V6</a>
+    <span class="plura-login-separator" aria-hidden="true"></span>
+    <a href="https://siem.plura.io/login" target="_blank" rel="noopener noreferrer" aria-label="V5にログイン（新しいタブで開く）">V5</a>
+  </div>
+</details><a class="btn btn-primary" href="contact.html">導入相談 <svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></div>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="メニューを開く" class="menu-button" id="menu-toggle" type="button"><span data-menu-icon=""><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></span><span data-close-icon="" hidden=""><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"></path></svg></span></button>
+</div></header>

@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="light" name="color-scheme"/>
+<meta content="#2458e8" name="theme-color"/>
+<title>PoCの有償化を提案します | PLURAキャンペーン</title>
+<meta content="サイバーセキュリティを支える検証のあり方。購入予定額の3〜5％程度をPoC費用として支払い、導入時に全額を購入代金に充当する仕組みを提案します。" name="description"/>
+<meta content="Qubit Security Inc." name="author"/>
+<meta content="7.2-20261003-paid-poc-campaign" name="plura-website-version"/>
+<!-- Preserve the supplied review site's indexing policy. -->
+<meta content="noindex, follow" name="robots"/>
+<link href="https://www.plura.io/v7.2/ja/campaign-poc.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="ja_JP" property="og:locale"/>
+<meta content="PLURA" property="og:site_name"/>
+<meta content="PoCの有償化を提案します | PLURAキャンペーン" property="og:title"/>
+<meta content="検証には機材と人の時間が必要です。その価値に見合う対価を。検証費用は3〜5％、導入時に全額を購入代金に充当します。" property="og:description"/>
+<meta content="https://www.plura.io/v7.2/ja/campaign-poc.html" property="og:url"/>
+<link href="../res/images/favicon.ico" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="../res/css/site.css?v=7.1-20260917-final" rel="stylesheet"/>
+<link href="../res/css/pages.css?v=7.1-20260917-final" rel="stylesheet"/>
+<link href="../res/css/readability.css?v=7.1-20260917-final" rel="stylesheet"/>
+<script defer="" src="../res/js/include.js?v=7.1-20260922-shared-1" data-site-script="../res/js/site.js?v=7.1-20260917-final"></script>
+<style id="plura-site-hover-styles" data-build="20260919-all-1">
+@media screen and (any-hover:hover) {
+html:not([data-plura-all-hover-ready]) #main :is(.card,.plan-card,.threat-card,.resource-card,.resource-link,.a-value-card,.zt-support-card,.zt-model-item,.zt-detail-card,.soc-report-card,.platform-soc-report-card,.certificate-card,.quote-card,.contact-simple__card,.arch-step):hover {border-color:#8daef5;box-shadow:0 10px 28px rgba(28,72,156,.13);transform:translateY(-3px);}
+html:not([data-plura-all-hover-ready]) #main :is(.large-step,.timeline-step,.feature-line,.evidence-row,.report-line,.analysis-row,.a-report-line):hover {background-color:#f1f6ff;box-shadow:inset 3px 0 0 #2458e8;}
+html:not([data-plura-all-hover-ready]) #main .zt-workflow > article:hover {background-color:#f1f6ff;box-shadow:inset 3px 0 0 #2458e8;}
+html:not([data-plura-all-hover-ready]) #main .faq-item > summary:hover {background-color:#f1f6ff;color:#2458e8;}
+}
+/* PLURA / entire KO / input-aware feedback. Existing inline and shared CSS stays intact. */
+@media screen {
+.btn:is(.is-pointer-hover,.ph-keyboard) {transform:translateY(-2px)}
+.btn-primary:is(.is-pointer-hover,.ph-keyboard) {filter:brightness(.94)}
+.main-nav a:is(.is-pointer-hover,.ph-keyboard) {color:var(--accent)}
+.nav-group>summary:is(.is-pointer-hover,.ph-keyboard) {color:var(--accent)}
+.main-nav .dropdown a:is(.is-pointer-hover,.ph-keyboard) {background:#eef3ff;color:var(--accent)}
+.footer-col a:is(.is-pointer-hover,.ph-keyboard) {color:var(--accent)}
+.footer-info a:is(.is-pointer-hover,.ph-keyboard) {color:var(--accent)}
+.footer-legal a:is(.is-pointer-hover,.ph-keyboard),
+.footer-languages a:is(.is-pointer-hover,.ph-keyboard) {color:var(--accent)}
+:where(.v71-pages) .btn:is(.is-pointer-hover,.ph-keyboard) {transform:translateY(-2px)}
+:where(.v71-pages) .btn-primary:is(.is-pointer-hover,.ph-keyboard) {background:#8eabe9}
+:where(.v71-pages) .btn-dark:is(.is-pointer-hover,.ph-keyboard) {background:#202c47}
+:where(.v71-pages) .breadcrumbs a:is(.is-pointer-hover,.ph-keyboard) {color:#9eb7ec}
+:where(.v71-pages) .local-nav a:is(.is-pointer-hover,.ph-keyboard) {color:var(--teal);border-bottom-color:var(--teal)}
+.v71-pages .btn-primary:is(.is-pointer-hover,.ph-keyboard) {background:#1c47c1}
+.v71-pages .btn-dark:is(.is-pointer-hover,.ph-keyboard) {background:#132b51}
+.v71-pages .breadcrumbs a:is(.is-pointer-hover,.ph-keyboard) {color:var(--accent)}
+.v71-pages .local-nav a:is(.is-pointer-hover,.ph-keyboard) {color:var(--accent);border-bottom-color:var(--accent)}
+.v71-pages .plan-card.featured .btn-primary:is(.is-pointer-hover,.ph-keyboard) {background:#e9f0ff}
+
+}
+/* PLURA: one consistent blue feedback layer, scoped to existing components.
+   No font-size, line-height, padding, grid, width, or document order changes. */
+@media screen {
+  body[data-page] { --ph-blue:#2458e8; --ph-tint:#f1f6ff; --ph-line:#8daef5; }
+  body[data-page] .ph-feedback {
+    transition-property:color,background-color,border-color,box-shadow,transform,filter;
+    transition-duration:200ms;
+    transition-timing-function:ease;
+  }
+  body[data-page] #main [data-ph-kind] :is(.icon,.card-icon,.a-value-top,.zt-support-icon,.timeline-index,.aih-icon,.pa-node-icon,.pa-service-icon,.soc-report-icon,.platform-soc-report-icon) {
+    transition:color 180ms ease,background-color 180ms ease,border-color 180ms ease,transform 180ms ease,box-shadow 180ms ease;
+  }
+  /* Non-clickable containers retain their natural cursor and accessibility semantics. */
+  body[data-page] #main [data-ph-kind="card"]:is(.is-pointer-hover,.ph-keyboard) {
+    border-color:var(--ph-line);
+    box-shadow:0 10px 28px rgba(28,72,156,.13);
+    transform:translateY(-3px);
+  }
+  body[data-page] #main [data-ph-kind="card"]:is(.is-pointer-hover,.ph-keyboard):not(.featured):not(.quote-card) {
+    background-color:var(--ph-tint);
+  }
+  body[data-page] #main [data-ph-kind="card"]:is(.is-pointer-hover,.ph-keyboard):not(.featured) :is(h3,.contact-simple__value) {
+    color:#214fbf;
+  }
+  body[data-page] #main [data-ph-kind="card"]:is(.is-pointer-hover,.ph-keyboard) :is(.card-icon,.zt-support-icon,.soc-report-icon,.platform-soc-report-icon,.contact-simple__icon) {
+    background-color:var(--ph-blue);
+    color:#fff;
+    border-color:var(--ph-blue);
+    transform:translateY(-2px);
+  }
+  body[data-page] #main [data-ph-kind="card"]:is(.is-pointer-hover,.ph-keyboard) .a-value-top > .icon {
+    color:var(--ph-blue); transform:translateY(-2px);
+  }
+  /* Panel feedback doesn't move either the panel or neighbouring copy. */
+  body[data-page] #main [data-ph-kind="panel"]:is(.is-pointer-hover,.ph-keyboard) {
+    border-color:var(--ph-line);
+    box-shadow:0 12px 34px rgba(28,72,156,.13);
+  }
+  body[data-page] #main [data-ph-kind="tile"]:is(.is-pointer-hover,.ph-keyboard) {
+    background-color:var(--ph-tint);
+    box-shadow:inset 0 0 0 1px #a5bff3;
+  }
+  /* Evidence / process rows: no vertical translation, so the target remains stable. */
+  body[data-page] #main [data-ph-kind="row"]:is(.is-pointer-hover,.ph-keyboard) {
+    background-color:var(--ph-tint);
+    border-color:#b1c8f2;
+    box-shadow:inset 3px 0 0 var(--ph-blue);
+  }
+  body[data-page] #main [data-ph-kind="row"]:is(.is-pointer-hover,.ph-keyboard) :is(h3,h4,strong,.row-stage,.source) {
+    color:#214fbf;
+  }
+  body[data-page] #main [data-ph-kind="row"]:is(.is-pointer-hover,.ph-keyboard) > :is(.icon,.mono) {
+    color:var(--ph-blue);
+  }
+  body[data-page] #main [data-ph-kind="row"]:is(.is-pointer-hover,.ph-keyboard) .timeline-index {
+    background-color:var(--ph-blue); border-color:var(--ph-blue); color:#fff;
+    box-shadow:0 0 0 3px rgba(36,88,232,.10);
+  }
+  /* Dark-blue report panels keep light text and never get a white overlay. */
+  body[data-page] #main .analysis-board .analysis-row:is(.is-pointer-hover,.ph-keyboard) {
+    background-color:rgba(120,170,255,.15);
+    box-shadow:inset 3px 0 0 #93b9ff;
+  }
+  body[data-page] #main .analysis-board .analysis-row:is(.is-pointer-hover,.ph-keyboard) :is(b,strong,span) {color:#eef5ff;}
+  body[data-page] #main .data-table tbody tr:is(.is-pointer-hover,.ph-keyboard) > td {
+    background-color:#eff5ff;
+    transition:background-color 180ms ease;
+  }
+  body[data-page] #main [data-ph-kind="faq"]:is(.is-pointer-hover,.ph-keyboard) {
+    color:var(--ph-blue); background-color:var(--ph-tint);
+  }
+  body[data-page] #main [data-ph-kind="faq"]:is(.is-pointer-hover,.ph-keyboard)::after {color:var(--ph-blue);}
+  /* Tabs are preview highlights only. Selection still requires click or keyboard. */
+  body[data-page] #main [data-ph-kind="tab"]:is(.is-pointer-hover,.ph-keyboard):not([aria-selected="true"]):not([aria-pressed="true"]) {
+    color:#214fbf; background-color:#edf3ff; border-color:#9cb7f0;
+  }
+  body[data-page] [data-ph-kind="button"]:is(.is-pointer-hover,.ph-keyboard):not(:disabled):not([aria-disabled="true"]) {
+    box-shadow:0 5px 16px rgba(35,75,155,.19);
+    transform:translateY(-2px);
+  }
+  body[data-page] [data-ph-kind="button"]:is(.is-pointer-hover,.ph-keyboard):is(.btn-primary,.btn-dark) {
+    background-color:#194acd; border-color:#194acd; color:#fff;
+  }
+  body[data-page] #main [data-ph-kind="link"]:is(.is-pointer-hover,.ph-keyboard) {
+    color:var(--ph-blue); text-decoration:underline; text-underline-offset:4px;
+  }
+  body[data-page] #main .a-soc [data-ph-kind="link"]:is(.is-pointer-hover,.ph-keyboard) {color:#dce9ff;}
+  body[data-page] #main [data-ph-kind="link"]:is(.is-pointer-hover,.ph-keyboard) > .icon {transform:translateX(3px);}
+  body[data-page] .site-header [data-ph-kind="nav"]:is(.is-pointer-hover,.ph-keyboard),
+  body[data-page] .site-footer [data-ph-kind="nav"]:is(.is-pointer-hover,.ph-keyboard) {color:var(--ph-blue);}
+  body[data-page] .site-header .dropdown [data-ph-kind="nav"]:is(.is-pointer-hover,.ph-keyboard) {background-color:#eef4ff;}
+  body[data-page] #main .a-proof-strip > div:is(.is-pointer-hover,.ph-keyboard) {
+    background-color:#edf3ff; box-shadow:0 0 0 8px #edf3ff;
+  }
+  body[data-page] #main .a-proof-strip > div:is(.is-pointer-hover,.ph-keyboard) :is(b,.icon) {color:var(--ph-blue);}
+  body[data-page] #main .a-proof-strip > div:is(.is-pointer-hover,.ph-keyboard) > .icon {transform:translateY(-2px);}
+  /* Main-panel transitions also run on a hybrid-input PC. */
+  body[data-page] #main .a-console :is(.a-flow-icon,.a-console-summary,.a-console-row,.a-side-icons>.icon) {
+    transition:color 200ms ease,background-color 200ms ease,border-color 200ms ease,box-shadow 200ms ease,transform 200ms ease;
+  }
+  /* Tactic header / compact diagram navigation and keyboard feedback. */
+  body[data-page] #main .ph-keyboard:focus-visible {outline:3px solid #2458e8;outline-offset:4px;}
+  body[data-page] #main .pa-user:is(.is-pointer-hover,.ph-keyboard) {border-color:#8eb1f6;box-shadow:0 5px 17px rgba(36,88,232,.10);}
+}
+@media (prefers-reduced-motion:reduce) {
+  body[data-page] .ph-feedback,
+  body[data-page] .ph-feedback *,
+  body[data-page] .ph-feedback::before,
+  body[data-page] .ph-feedback::after {
+    transition:none !important; animation:none !important;
+  }
+  body[data-page] .ph-feedback:is(.is-pointer-hover,.ph-keyboard),
+  body[data-page] .ph-feedback:is(.is-pointer-hover,.ph-keyboard) :is(.icon,.card-icon,.a-flow-icon,.timeline-index,.aih-icon,.pa-node-icon,.pa-service-icon,.soc-report-icon,.platform-soc-report-icon) {transform:none !important;}
+}
+/* No focus/hover decorations should leak into a printed page. */
+@media print {
+  body[data-page] .ph-feedback {transition:none !important;animation:none !important;}
+}
+
+</style>
+<style id="plura-poc-campaign-styles" data-build="20261003-campaign-1">
+
+/* Campaign-only styles. No changes to the shared CSS or existing pages. */
+#main.poc-campaign {
+  --cp-ink:#182b4b; --cp-copy:#405571; --cp-muted:#536881;
+  --cp-blue:#2458e8; --cp-line:#dce5f4; --cp-soft:#f4f7fd;
+  background:#fff; color:var(--cp-ink);
+}
+#main.poc-campaign .cp-wrap {width:min(1248px,calc(100% - 112px));margin-inline:auto;}
+#main.poc-campaign :is(section[id],article[id]) {scroll-margin-top:155px;}
+#main.poc-campaign :is(h1,h2,h3,p) {word-break:normal;overflow-wrap:anywhere;}
+#main.poc-campaign .cp-kicker {margin:0 0 16px;color:var(--cp-blue);font-size:13px;font-weight:600;line-height:1.6;letter-spacing:.12em;}
+#main.poc-campaign h2 {font-size:clamp(28px,2.9vw,39px);font-weight:700;line-height:1.48;letter-spacing:-.05em;}
+#main.poc-campaign h3 {font-size:22px;font-weight:600;line-height:1.5;letter-spacing:-.035em;}
+#main.poc-campaign .cp-section {padding:84px 0;}
+#main.poc-campaign .cp-body {color:var(--cp-copy);font-size:17px;line-height:1.95;}
+#main.poc-campaign .cp-body strong {color:var(--cp-ink);font-weight:600;}
+#main.poc-campaign .cp-note {margin-top:18px;color:var(--cp-muted);font-size:14px;line-height:1.85;}
+#main.poc-campaign .cp-actions {display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:28px;}
+#main.poc-campaign .cp-actions .btn {min-height:52px;font-size:15px;}
+#main.poc-campaign .cp-quiet-link {display:inline-flex;align-items:center;gap:10px;padding:12px 0;font-size:15px;font-weight:500;color:var(--cp-copy);}
+#main.poc-campaign .cp-quiet-link:is(:hover,:focus-visible) {color:var(--cp-blue);text-decoration:underline;text-underline-offset:5px;}
+#main.poc-campaign .cp-hero {padding:30px 0 62px;background:linear-gradient(110deg,#fff 15%,#f5f8ff 100%);border-bottom:1px solid var(--cp-line);}
+#main.poc-campaign .breadcrumbs {display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 46px;color:#5c7090;font-size:13px;line-height:1.7;}
+#main.poc-campaign .breadcrumbs .icon {width:14px;height:14px;color:#8a9dba;}
+#main.poc-campaign .cp-hero-grid {display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr);gap:70px;align-items:center;}
+#main.poc-campaign .cp-hero-copy {min-width:0;}
+#main.poc-campaign .cp-campaign-label {display:inline-flex;align-items:center;gap:10px;margin:0 0 20px;color:var(--cp-blue);font-size:14px;font-weight:600;letter-spacing:.04em;}
+#main.poc-campaign .cp-campaign-label::before {content:"";width:22px;height:2px;background:var(--cp-blue);}
+#main.poc-campaign h1 {margin:0;color:var(--cp-ink);font-size:clamp(42px,4.5vw,66px);font-weight:700;line-height:1.3;letter-spacing:-.055em;}
+#main.poc-campaign h1 span {color:var(--cp-blue);}
+#main.poc-campaign .cp-hero-lead {margin:24px 0 0;color:var(--cp-ink);font-size:21px;font-weight:500;line-height:1.8;}
+#main.poc-campaign .cp-hero-desc {max-width:600px;margin:14px 0 0;color:var(--cp-copy);font-size:17px;line-height:1.9;}
+#main.poc-campaign .cp-proposal-card {padding:32px 32px 28px;position:relative;border:1px solid #ccdaf6;border-top:4px solid var(--cp-blue);border-radius:14px;background:#fff;box-shadow:0 16px 45px rgba(31,65,125,.07);}
+#main.poc-campaign .cp-proposal-label {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;color:#385174;font-size:14px;font-weight:600;}
+#main.poc-campaign .cp-proposal-label span {padding:3px 8px;border-radius:4px;background:#eef3ff;color:#2a52b1;font-size:11px;letter-spacing:.08em;}
+#main.poc-campaign .cp-rate-context {margin:28px 0 4px;color:var(--cp-copy);font-size:16px;}
+#main.poc-campaign .cp-rate {display:flex;align-items:baseline;gap:10px;color:var(--cp-blue);line-height:1.15;}
+#main.poc-campaign .cp-rate strong {font-size:76px;font-weight:700;letter-spacing:-.07em;font-variant-numeric:tabular-nums;}
+#main.poc-campaign .cp-rate small {font-size:20px;font-weight:500;}
+#main.poc-campaign .cp-rate-caption {margin:10px 0 0;color:var(--cp-copy);font-size:16px;line-height:1.7;}
+#main.poc-campaign .cp-credit {display:flex;align-items:center;gap:14px;margin-top:24px;padding:20px 0 0;border-top:1px solid var(--cp-line);}
+#main.poc-campaign .cp-credit-icon {display:grid;place-items:center;flex:0 0 42px;width:42px;height:42px;background:#eaf2ff;border-radius:50%;color:var(--cp-blue);}
+#main.poc-campaign .cp-credit strong {display:block;font-size:19px;font-weight:600;line-height:1.5;color:var(--cp-ink);}
+#main.poc-campaign .cp-credit p {margin:3px 0 0;color:var(--cp-copy);font-size:14px;line-height:1.7;}
+#main.poc-campaign .cp-local {border-bottom:1px solid var(--cp-line);background:#fff;}
+#main.poc-campaign .cp-local .cp-wrap {display:flex;flex-wrap:wrap;gap:0 32px;}
+#main.poc-campaign .cp-local a {padding:19px 0 17px;border-bottom:2px solid transparent;font-size:15px;font-weight:500;line-height:1.6;color:var(--cp-copy);}
+#main.poc-campaign .cp-local a:is(:hover,:focus-visible) {color:var(--cp-blue);border-bottom-color:var(--cp-blue);}
+#main.poc-campaign .cp-why-grid {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:start;}
+#main.poc-campaign .cp-why-copy h2 {margin-bottom:22px;}
+#main.poc-campaign .cp-resource-list {list-style:none;margin:0;padding:0;border-top:1px solid var(--cp-line);}
+#main.poc-campaign .cp-resource-list li {display:grid;grid-template-columns:42px minmax(0,1fr);gap:17px;padding:24px 0;border-bottom:1px solid var(--cp-line);}
+#main.poc-campaign .cp-resource-icon {display:grid;place-items:center;width:40px;height:40px;background:var(--cp-soft);border:1px solid var(--cp-line);border-radius:10px;color:var(--cp-blue);}
+#main.poc-campaign .cp-resource-list h3 {font-size:19px;}
+#main.poc-campaign .cp-resource-list p {margin:7px 0 0;font-size:16px;line-height:1.85;color:var(--cp-copy);}
+#main.poc-campaign .cp-startup-note {margin-top:26px;padding:19px 22px;border-left:3px solid var(--cp-blue);background:var(--cp-soft);font-size:16px;color:var(--cp-copy);line-height:1.9;}
+#main.poc-campaign .cp-startup-note strong {color:var(--cp-ink);font-weight:600;}
+#main.poc-campaign .cp-model {background:var(--cp-soft);border-block:1px solid #e7edf7;}
+#main.poc-campaign .cp-section-heading {max-width:860px;margin-bottom:36px;}
+#main.poc-campaign .cp-section-heading .cp-body {margin-top:16px;}
+#main.poc-campaign .cp-steps {list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;}
+#main.poc-campaign .cp-step {padding:26px 0 0;border-top:2px solid #c2d2f4;}
+#main.poc-campaign .cp-step-index {display:inline-block;color:var(--cp-blue);font-size:13px;letter-spacing:.1em;font-weight:600;}
+#main.poc-campaign .cp-step h3 {margin:15px 0 10px;font-size:23px;}
+#main.poc-campaign .cp-step p {color:var(--cp-copy);font-size:16px;line-height:1.9;}
+#main.poc-campaign .cp-example {margin-top:40px;border:1px solid #cbd8ee;border-radius:14px;background:#fff;overflow:hidden;}
+#main.poc-campaign .cp-example-head {display:flex;align-items:center;justify-content:space-between;gap:18px;padding:24px 30px;border-bottom:1px solid var(--cp-line);}
+#main.poc-campaign .cp-example-head h3 {font-size:19px;}
+#main.poc-campaign .cp-example-head p {margin:5px 0 0;color:var(--cp-muted);font-size:14px;line-height:1.75;}
+#main.poc-campaign .cp-example-price {flex-shrink:0;color:var(--cp-ink);font-size:30px;font-weight:700;letter-spacing:-.04em;}
+#main.poc-campaign .cp-math-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}
+#main.poc-campaign .cp-math {padding:27px 30px 25px;}
+#main.poc-campaign .cp-math+.cp-math {border-left:1px solid var(--cp-line);}
+#main.poc-campaign .cp-math h4 {font-size:15px;font-weight:600;letter-spacing:0;line-height:1.6;color:var(--cp-blue);}
+#main.poc-campaign .cp-math dl {margin:18px 0 0;}
+#main.poc-campaign .cp-math dl>div {display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-top:12px;}
+#main.poc-campaign .cp-math dt {color:var(--cp-copy);font-size:15px;line-height:1.75;}
+#main.poc-campaign .cp-math dd {margin:0;color:var(--cp-ink);font-size:20px;font-weight:600;line-height:1.5;white-space:nowrap;font-variant-numeric:tabular-nums;}
+#main.poc-campaign .cp-math .cp-total {margin-top:20px;padding-top:17px;border-top:1px solid #e3eaf5;}
+#main.poc-campaign .cp-math .cp-total :is(dt,dd) {color:var(--cp-blue);font-weight:600;}
+#main.poc-campaign .cp-example-bottom {padding:18px 30px;background:#f8faff;border-top:1px solid var(--cp-line);color:#364e70;font-size:15px;line-height:1.8;}
+#main.poc-campaign .cp-example-bottom strong {color:var(--cp-ink);font-weight:600;}
+#main.poc-campaign .cp-benefit-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:36px;}
+#main.poc-campaign .cp-benefit {padding:30px;border:1px solid var(--cp-line);border-radius:12px;background:#fff;}
+#main.poc-campaign .cp-benefit-label {display:flex;align-items:center;gap:10px;margin:0 0 17px;color:#365cae;font-size:14px;font-weight:600;}
+#main.poc-campaign .cp-benefit h3 {margin-bottom:16px;}
+#main.poc-campaign .cp-benefit p {color:var(--cp-copy);font-size:16px;line-height:1.95;}
+#main.poc-campaign .cp-common-goal {margin-top:30px;display:flex;align-items:center;justify-content:center;gap:12px;padding:21px;background:#eef4ff;border-radius:8px;color:#2b4671;font-size:17px;line-height:1.8;text-align:center;}
+#main.poc-campaign .cp-common-goal .icon {color:var(--cp-blue);}
+#main.poc-campaign .cp-close {padding:0 0 80px;}
+#main.poc-campaign .cp-close-panel {padding:46px 48px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:center;border-radius:16px;background:#1d2c50;color:#fff;}
+#main.poc-campaign .cp-close-panel .cp-kicker {color:#b7d0ff;margin-bottom:13px;}
+#main.poc-campaign .cp-close-panel h2 {color:#fff;font-size:clamp(27px,2.75vw,38px);}
+#main.poc-campaign .cp-close-panel p:not(.cp-kicker) {color:#dbe7fc;font-size:16px;line-height:1.9;margin-top:18px;}
+#main.poc-campaign .cp-close-actions {display:flex;flex-direction:column;align-items:center;gap:8px;}
+#main.poc-campaign .cp-close-actions .btn {background:#fff;color:#244fbd;border:1px solid #fff;white-space:nowrap;}
+#main.poc-campaign .cp-close-actions .btn:is(:hover,:focus-visible) {background:#edf3ff;border-color:#edf3ff;}
+#main.poc-campaign .cp-close-actions .cp-quiet-link {color:#deebff;}
+#main.poc-campaign .cp-close-panel a:focus-visible {outline-color:#aecbff;}
+@media (max-width:1190px) {
+  #main.poc-campaign .cp-wrap {width:calc(100% - 72px);}
+  #main.poc-campaign .cp-hero-grid {gap:38px;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);}
+  #main.poc-campaign .cp-why-grid {gap:40px;}
+  #main.poc-campaign .cp-rate strong {font-size:66px;}
+}
+@media (max-width:900px) {
+  #main.poc-campaign .cp-wrap {width:calc(100% - 56px);}
+  #main.poc-campaign .cp-hero-grid {gap:32px;grid-template-columns:minmax(0,1fr);}
+  #main.poc-campaign .cp-proposal-card {max-width:560px;width:100%;}
+  #main.poc-campaign .cp-hero-desc {max-width:680px;}
+  #main.poc-campaign .cp-why-grid {grid-template-columns:minmax(0,1fr);gap:32px;}
+  #main.poc-campaign .cp-section {padding:60px 0;}
+  #main.poc-campaign .cp-steps {gap:24px;}
+  #main.poc-campaign .cp-step h3 {font-size:21px;}
+  #main.poc-campaign .cp-benefit-grid {gap:22px;}
+  #main.poc-campaign .cp-benefit {padding:25px;}
+  #main.poc-campaign .cp-close-panel {padding:34px;grid-template-columns:minmax(0,1fr);}
+  #main.poc-campaign .cp-close-actions {flex-direction:row;justify-content:start;flex-wrap:wrap;gap:12px 24px;}
+}
+@media (max-width:600px) {
+  #main.poc-campaign .cp-wrap {width:calc(100% - 40px);}
+  #main.poc-campaign .cp-hero {padding:24px 0 38px;}
+  #main.poc-campaign .breadcrumbs {margin-bottom:29px;font-size:12px;gap:7px;}
+  #main.poc-campaign .cp-campaign-label {font-size:13px;margin-bottom:17px;}
+  #main.poc-campaign h1 {font-size:clamp(35px,9.9vw,49px);line-height:1.38;}
+  #main.poc-campaign .cp-hero-lead {font-size:18px;line-height:1.85;margin-top:22px;}
+  #main.poc-campaign .cp-hero-desc {font-size:16px;}
+  #main.poc-campaign .cp-proposal-card {padding:24px;}
+  #main.poc-campaign .cp-rate-context {margin-top:23px;}
+  #main.poc-campaign .cp-rate strong {font-size:65px;}
+  #main.poc-campaign .cp-rate small {font-size:18px;}
+  #main.poc-campaign .cp-credit strong {font-size:18px;}
+  #main.poc-campaign .cp-local .cp-wrap {gap:0;justify-content:space-between;}
+  #main.poc-campaign .cp-local a {font-size:13px;padding:16px 0 14px;}
+  #main.poc-campaign .cp-section {padding:48px 0;}
+  #main.poc-campaign h2 {font-size:28px;}
+  #main.poc-campaign .cp-kicker {font-size:12px;margin-bottom:12px;}
+  #main.poc-campaign .cp-body {font-size:16px;}
+  #main.poc-campaign .cp-startup-note {padding:16px 18px;font-size:15px;}
+  #main.poc-campaign .cp-steps {grid-template-columns:minmax(0,1fr);gap:24px;}
+  #main.poc-campaign .cp-step {padding-top:20px;}
+  #main.poc-campaign .cp-step h3 {margin-top:9px;}
+  #main.poc-campaign .cp-example {margin-top:30px;}
+  #main.poc-campaign .cp-example-head {padding:20px;align-items:flex-start;flex-direction:column;gap:12px;}
+  #main.poc-campaign .cp-example-price {font-size:28px;}
+  #main.poc-campaign .cp-math-grid {grid-template-columns:minmax(0,1fr);}
+  #main.poc-campaign .cp-math {padding:23px 20px;}
+  #main.poc-campaign .cp-math+.cp-math {border-left:0;border-top:1px solid var(--cp-line);}
+  #main.poc-campaign .cp-example-bottom {padding:17px 20px;font-size:14px;}
+  #main.poc-campaign .cp-note {font-size:13px;}
+  #main.poc-campaign .cp-benefit-grid {grid-template-columns:minmax(0,1fr);margin-top:26px;gap:18px;}
+  #main.poc-campaign .cp-benefit {padding:24px;}
+  #main.poc-campaign .cp-common-goal {font-size:15px;align-items:flex-start;text-align:left;padding:18px;}
+  #main.poc-campaign .cp-common-goal .icon {margin-top:3px;}
+  #main.poc-campaign .cp-close {padding-bottom:45px;}
+  #main.poc-campaign .cp-close-panel {padding:29px 23px;gap:24px;}
+  #main.poc-campaign .cp-close-panel h2 {font-size:27px;}
+  #main.poc-campaign .cp-close-panel p:not(.cp-kicker) {font-size:15px;}
+}
+@media (max-width:359px) {
+  #main.poc-campaign .cp-wrap {width:calc(100% - 32px);}
+  #main.poc-campaign .cp-proposal-card {padding:22px 20px;}
+  #main.poc-campaign .cp-rate strong {font-size:57px;}
+  #main.poc-campaign .cp-local a {font-size:12px;}
+  #main.poc-campaign .cp-close-panel h2 {font-size:25px;}
+  #main.poc-campaign .cp-credit {gap:10px;}
+  #main.poc-campaign .cp-math dd {font-size:18px;}
+}
+@media (prefers-reduced-motion:reduce) {
+  #main.poc-campaign * {scroll-behavior:auto;transition:none;animation:none;}
+}
+
+</style>
+<style id="plura-poc-terms-styles">
+/* PoC / PoV definitions only. Shared styles and existing sections are unchanged. */
+#main.poc-campaign .cp-term-guide {display:grid;gap:8px;max-width:600px;margin:18px 0 0;padding:14px 18px;border:1px solid var(--cp-line);border-radius:8px;background:#fff;}
+#main.poc-campaign .cp-term-guide > div {display:grid;grid-template-columns:38px minmax(0,1fr);column-gap:12px;align-items:baseline;}
+#main.poc-campaign .cp-term-guide dt {margin:0;color:var(--cp-blue);font-size:14px;font-weight:700;line-height:1.75;}
+#main.poc-campaign .cp-term-guide dd {display:flex;flex-wrap:wrap;gap:0 8px;min-width:0;margin:0;color:var(--cp-copy);font-size:14px;line-height:1.75;word-break:normal;overflow-wrap:anywhere;}
+#main.poc-campaign .cp-term-guide .cp-term-meaning {color:var(--cp-muted);}
+</style>
+<style id="plura-locale-ja">
+html[lang="ja"],html[lang="ja"] body { --font:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif; font-family:var(--font); line-break:strict; }
+html[lang="ja"] :is(#main,.site-header,.site-footer) :is(h1,h2,h3,h4,p,li,th,td,dt,dd,summary,span,strong,a,button) { word-break:normal; line-break:strict; }
+html[lang="ja"] #main :is(h1,h2,h3) { text-wrap:balance; letter-spacing:0; }
+html[lang="ja"] #main :is(p,li,th,td) { letter-spacing:normal; }
+#main :is(h1,h2,h3,h4,p,li,dt,dd,th,td,summary,.btn,.tab), .main-nav .dropdown a :is(strong,span) { overflow-wrap:anywhere; }
+#main :is(.btn,.tab,.cs-button,.cs-inline-link,.cs-kind,.pa-node-title,.pa-edr-badge,.soc-story-badge),
+.site-header .main-nav .dropdown a :is(strong,span), .site-footer.v71-footer .footer-resource-label { white-space:normal; }
+.site-header .main-nav .dropdown a { height:auto; }
+@media (min-width:1024px) and (max-width:1240px) {
+  .site-header .nav-inner, .site-header .main-nav { column-gap:clamp(9px,1.25vw,15px); }
+  .site-header .main-nav .nav-group>summary { font-size:13px; }
+}
+@media (max-width:600px) {
+  #main :is(.btn,.tab,.cs-button,.cs-inline-link,.soc-story-badge) { max-width:100%; height:auto; text-align:center; }
+  #main :is(.subhero h1,.section-title,.section-head h2,.final-cta h2,.a-contact h2,.lead) br { display:none; }
+}
+#main.poc-campaign .cp-math dl>div { flex-wrap:wrap; gap:3px 14px; }
+#main.poc-campaign .cp-math dd { margin-inline-start:auto; }
+#main.poc-campaign .cp-close-actions .btn { white-space:normal; }
+</style>
+</head>
+<body data-page="campaign-poc.html" data-website-version="7.2">
+<a class="skip-link" href="#main">本文へスキップ</a>
+<div class="site-header" data-include-path="./p_header.html" data-include-kind="header" data-nav-current="campaign-poc.html"><noscript><div class="wrap nav-inner"><a class="brand" href="index.html">PLURA</a><a href="p_header.html">すべてのメニューを表示</a></div></noscript></div>
+<main class="v71-pages poc-campaign" id="main" tabindex="-1">
+  <!-- Campaign position, not a posted quotation or a guaranteed contractual offer. -->
+  <section class="cp-hero" aria-labelledby="campaign-title">
+    <div class="cp-wrap">
+      <nav aria-label="現在位置" class="breadcrumbs"><a href="index.html">ホーム</a><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></svg><a href="adoption.html">導入のご案内</a><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></svg><span aria-current="page">有償PoCキャンペーン</span></nav>
+      <div class="cp-hero-grid">
+        <div class="cp-hero-copy">
+          <p class="cp-campaign-label">PLURA CAMPAIGN</p>
+          <h1 id="campaign-title">PoCの有償化を<br/><span>提案します。</span></h1>
+          <p class="cp-hero-lead">検証は欠かせません。<br/>検証にかかる労力にも、正当な対価が必要です。</p>
+          <p class="cp-hero-desc">セキュリティ製品のPoCやPoVには、機材、人材、時間が必要です。提供企業とお客様が費用を分担し、ともに検証に取り組むことを提案します。</p>
+          <dl class="cp-term-guide" aria-label="PoC・PoVの意味">
+            <div><dt>PoC</dt><dd><span lang="en">Proof of Concept</span><span class="cp-term-meaning">（概念実証）</span></dd></div>
+            <div><dt>PoV</dt><dd><span lang="en">Proof of Value</span><span class="cp-term-meaning">（価値検証）</span></dd></div>
+          </dl>
+          <div class="cp-actions"><a class="btn btn-primary" href="#proposal">3〜5％の提案を見る<svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"></path></svg></a><a class="cp-quiet-link" href="#why">なぜPoCを有償にするのか？ <span aria-hidden="true">↓</span></a></div>
+        </div>
+        <aside class="cp-proposal-card" aria-labelledby="proposal-card-title">
+          <h2 class="cp-proposal-label" id="proposal-card-title" style="font-size:14px;letter-spacing:0">ともに責任を持つ検証 <span>OUR PROPOSAL</span></h2>
+          <p class="cp-rate-context">購入予定額の</p>
+          <div class="cp-rate"><strong>3〜5％</strong><small>程度</small></div>
+          <p class="cp-rate-caption">をPoC費用として支払い</p>
+          <div class="cp-credit"><span class="cp-credit-icon"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"></path></svg></span><div><strong>導入時に全額を充当</strong><p>検証費用を購入代金の一部に充てます。</p></div></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <nav class="cp-local" aria-label="キャンペーンの内容へ"><div class="cp-wrap"><a href="#why">有償PoCの理由</a><a href="#proposal">3〜5％の提案</a><a href="#together">双方のメリット</a></div></nav>
+
+  <section class="cp-section" id="why" aria-labelledby="why-title">
+    <div class="cp-wrap">
+      <div class="cp-why-grid">
+        <div class="cp-why-copy">
+          <p class="cp-kicker">01 / WHY PAID PoC</p>
+          <h2 id="why-title">テストを決めたら、<br/>検証にも投資を。</h2>
+          <p class="cp-body">セキュリティ製品を導入する際、自社の環境で正しく動き、実際に役立つかをPoCやPoVで確かめることは重要です。</p>
+          <p class="cp-body">ただし、<strong>検証が必要だからといって、無償での提供が当然とはいえません。</strong>提供企業も機材を準備し、専門人材と時間を投入します。</p>
+        </div>
+        <ul class="cp-resource-list" aria-label="製品の検証に必要なもの">
+          <li><span class="cp-resource-icon"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="2"></rect><rect x="3" y="14" width="18" height="7" rx="2"></rect><path d="M7 6.5h.01M7 17.5h.01m5-11h5m-5 11h5"></path></svg></span><div><h3>機材とテスト環境</h3><p>必要な機材を確保し、お客様の環境に合わせて設置や設定を準備します。</p></div></li>
+          <li><span class="cp-resource-icon"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"></circle><path d="M3 21v-3a6 6 0 0 1 12 0v3m2-15a3 3 0 0 1 0 6m4 9v-3a5 5 0 0 0-4-5"></path></svg></span><div><h3>専門スタッフの参加</h3><p>担当者が検証を支援し、結果の分析やお客様の質問への回答を行います。</p></div></li>
+          <li><span class="cp-resource-icon"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span><div><h3>検証に集中する時間</h3><p>準備、テスト、結果の精査まで、提供企業が時間と人材を確保します。</p></div></li>
+        </ul>
+      </div>
+      <p class="cp-startup-note"><strong>スタートアップにとっては、なおさら大きな決断です。</strong>限られた機材と人材を検証に充てること自体が大きな負担です。費用を分担すれば、提供企業は検証の質を高めることに集中できます。</p>
+    </div>
+  </section>
+
+  <section class="cp-section cp-model" id="proposal" aria-labelledby="proposal-title">
+    <div class="cp-wrap">
+      <div class="cp-section-heading"><p class="cp-kicker">02 / A FAIR WAY TO VALIDATE</p><h2 id="proposal-title">まず検証に投資し、<br/>導入時にその費用を充当。</h2><p class="cp-body">購入予定額の<strong>3〜5％程度</strong>をPoC費用として支払い、製品導入時にその全額を購入代金から差し引きます。</p></div>
+      <ol class="cp-steps">
+        <li class="cp-step"><span class="cp-step-index" aria-hidden="true">STEP 01</span><h3>検証費用の支払い</h3><p>検証範囲を決め、購入予定額の3〜5％程度をPoC費用として支払います。</p></li>
+        <li class="cp-step"><span class="cp-step-index" aria-hidden="true">STEP 02</span><h3>双方が検証に参加</h3><p>提供企業が機材と専門人材を用意し、お客様は必要な機能と効果を確かめます。</p></li>
+        <li class="cp-step"><span class="cp-step-index" aria-hidden="true">STEP 03</span><h3>導入時に全額を充当</h3><p>導入を決めた場合、支払い済みのPoC費用を全額、購入代金から差し引きます。</p></li>
+      </ol>
+      <div class="cp-example" aria-labelledby="example-title">
+        <div class="cp-example-head"><div><h3 id="example-title">費用の充当例</h3><p>購入予定額と最終契約額がいずれも1億ウォンの場合</p></div><span class="cp-example-price">1億ウォン</span></div>
+        <div class="cp-math-grid">
+          <article class="cp-math" aria-labelledby="example-three"><h4 id="example-three">3％の場合</h4><dl><div><dt>PoC時の支払額</dt><dd>300万ウォン</dd></div><div><dt>導入時の残額</dt><dd>9,700万ウォン</dd></div><div class="cp-total"><dt>支払総額</dt><dd>1億ウォン</dd></div></dl></article>
+          <article class="cp-math" aria-labelledby="example-five"><h4 id="example-five">5％の場合</h4><dl><div><dt>PoC時の支払額</dt><dd>500万ウォン</dd></div><div><dt>導入時の残額</dt><dd>9,500万ウォン</dd></div><div class="cp-total"><dt>支払総額</dt><dd>1億ウォン</dd></div></dl></article>
+        </div>
+        <p class="cp-example-bottom">導入に至った場合、<strong>PoC費用は追加負担にならず、購入代金の一部に</strong>充当されます。</p>
+      </div>
+      <p class="cp-note">3〜5％は本キャンペーンの提案で、上記の金額は充当方法を示す例です。実際の基準額、検証範囲、費用、充当条件は事前に協議します。</p>
+    </div>
+  </section>
+
+  <section class="cp-section" id="together" aria-labelledby="together-title">
+    <div class="cp-wrap">
+      <p class="cp-kicker">03 / BETTER FOR BOTH SIDES</p>
+      <h2 id="together-title">提供企業にも、導入企業にも。<br/>双方にとって実りある検証を。</h2>
+      <div class="cp-benefit-grid">
+        <article class="cp-benefit"><div class="cp-benefit-label"><span aria-hidden="true">01</span> スタートアップ・提供企業</div><h3>負担を軽くし、<br/>検証に集中。</h3><p>機材や人材にかかる費用を分担することで、リソースが限られる提供企業もお客様の環境での検証と分析に集中できます。</p></article>
+        <article class="cp-benefit"><div class="cp-benefit-label"><span aria-hidden="true">02</span> お客様・導入企業</div><h3>必要な製品を見極め、<br/>検証に積極的に参加。</h3><p>自社に役立つ製品を慎重に選び、費用を負担することで検証にも主体的に参加できます。導入の判断に必要な結果を双方で確かめます。</p></article>
+      </div>
+      <p class="cp-common-goal"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"></path></svg><span>一方だけが費用を負担する検証から、<strong>双方が責任を持つ検証へ。</strong></span></p>
+    </div>
+  </section>
+
+  <section class="cp-close" aria-labelledby="campaign-close-title"><div class="cp-wrap"><div class="cp-close-panel">
+    <div><p class="cp-kicker">サイバーセキュリティを支えるために</p><h2 id="campaign-close-title">PoCの有償化を提案します。</h2><p>技術の価値と検証にかける労力を認めること。<br/>そこから、より良いセキュリティをともにつくる取り組みが始まります。</p></div>
+    <div class="cp-close-actions"><a class="btn" href="contact.html">有償PoCのご相談<svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"></path></svg></a><a class="cp-quiet-link" href="adoption.html">導入の流れを見る <span aria-hidden="true">→</span></a></div>
+  </div></div></section>
+</main>
+<div data-include-path="./p_footer.html" data-include-kind="footer"><noscript><div class="wrap"><a href="p_footer.html">フッターメニューを表示</a></div></noscript></div>
+<button aria-label="ページ上部へ" class="top-button" hidden="" id="back-top" type="button"><svg aria-hidden="true" class="icon" focusable="false" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"></path></svg></button>
+<noscript><div class="noscript-note wrap">JavaScriptが無効でもキャンペーン本文と費用例をご覧いただけます。共通メニューは上部のメニューとフッターのリンクから開いてください。</div></noscript>
+<script id="plura-site-hover-script" data-build="20260919-all-1">
+/* PLURA v7.1 / Site-wide hover layer / 20260919-all-1
+ * Visual state only: never opens links, submits forms, or changes selection.
+ * A real mouse (or hovering pen) works even when the primary input is touch.
+ * No external dependency, network request, storage, or animation loop.
+ */
+(function () {
+  'use strict';
+  function init() {
+    var main = document.getElementById('main');
+    if (!main || main.hasAttribute('data-plura-all-hover-ready')) return;
+    var groups = [
+  {
+    "selector": ".btn,\n.btn-primary,\n.footer-col a,\n.footer-info a,\n.footer-languages a,\n.footer-legal a,\n.main-nav .dropdown a,\n.main-nav a,\n.nav-group>summary,\n.v71-pages .breadcrumbs a,\n.v71-pages .btn-dark,\n.v71-pages .btn-primary,\n.v71-pages .local-nav a,\n.v71-pages .plan-card.featured .btn-primary,\n:where(.v71-pages) .breadcrumbs a,\n:where(.v71-pages) .btn,\n:where(.v71-pages) .btn-dark,\n:where(.v71-pages) .btn-primary,\n:where(.v71-pages) .local-nav a"
+  },
+  {
+    "selector": "#main :is(.card,.plan-card,.threat-card,.resource-card,.resource-link,.a-value-card,.zt-support-card,.zt-model-item,.zt-detail-card,.soc-report-card,.platform-soc-report-card,.certificate-card,.quote-card,.contact-simple__card,.arch-step)",
+    "kind": "card"
+  },
+  {
+    "selector": "#main :is(.subhero-aside:not(.platform-architecture):not(.hm-card):not(.ai-harness-aside),.analysis-board,.report-preview,.a-report,.a-console,.definition-box,.zt-count)",
+    "kind": "panel"
+  },
+  {
+    "selector": "#main :is(.large-step,.timeline-step,.feature-line,.evidence-row,.report-line,.analysis-row,.a-report-line), #main .zt-workflow > article",
+    "kind": "row"
+  },
+  {
+    "selector": "#main .faq-item > summary",
+    "kind": "faq"
+  },
+  {
+    "selector": "body[data-page] .btn",
+    "kind": "button"
+  },
+  {
+    "selector": "#main :is(.text-link,.feature-chips a,.local-nav a,.am-reference,.am-detail-link), #main .hm-footer>a",
+    "kind": "link"
+  },
+  {
+    "selector": "body[data-page] .site-header :is(.nav-group>summary,.dropdown a,.login-link), body[data-page] .site-footer a",
+    "kind": "nav"
+  }
+];
+    var nodes = [], known = new Set();
+    groups.forEach(function (group) {
+      document.querySelectorAll(group.selector).forEach(function (node) {
+        // Keep semantic roles and tabindex unchanged. Read-only cards stay read-only.
+        if (group.kind) node.setAttribute('data-ph-kind', group.kind);
+        if (!known.has(node)) { nodes.push(node); known.add(node); }
+      });
+    });
+    var keyboard = false;
+    function acceptsHover(event) {
+      return event.pointerType === 'mouse' ||
+        (event.pointerType === 'pen' && event.buttons === 0);
+    }
+    function disabled(node) {
+      return node.matches(':disabled, [aria-disabled="true"]');
+    }
+    function clearMouse() {
+      nodes.forEach(function (node) { node.classList.remove('is-pointer-hover'); });
+    }
+    function clearFocus() {
+      nodes.forEach(function (node) { node.classList.remove('ph-keyboard'); });
+    }
+    nodes.forEach(function (node) {
+      node.setAttribute('data-ph-managed', '');
+      // Move colour/background only. The browser keeps the original layout.
+      node.classList.add('ph-feedback');
+      function update(event) {
+        var on = acceptsHover(event) && !disabled(node);
+        if (node.classList.contains('is-pointer-hover') !== on) {
+          node.classList.toggle('is-pointer-hover', on);
+        }
+      }
+      function clear() { node.classList.remove('is-pointer-hover'); }
+      if (window.PointerEvent) {
+        node.addEventListener('pointerenter', update);
+        node.addEventListener('pointermove', update, {passive: true});
+        node.addEventListener('pointerleave', clear);
+        node.addEventListener('pointercancel', clear);
+      } else {
+        // Fallback for an older browser; ignore compatibility mouse events after touch.
+        node.addEventListener('mouseenter', function () {
+          if (Date.now() >= ignoreMouseUntil && !disabled(node)) node.classList.add('is-pointer-hover');
+        });
+        node.addEventListener('mouseleave', clear);
+      }
+    });
+    var ignoreMouseUntil = 0;
+    function directInput(event) {
+      keyboard = false;
+      clearFocus();
+      if (event.type === 'touchstart' || event.pointerType === 'touch') {
+        ignoreMouseUntil = Date.now() + 800;
+        clearMouse();
+      }
+    }
+    document.addEventListener(window.PointerEvent ? 'pointerdown' : 'mousedown', directInput, {passive: true, capture: true});
+    if (!window.PointerEvent) document.addEventListener('touchstart', directInput, {passive: true, capture: true});
+    document.addEventListener('keydown', function (event) {
+      if (['Tab','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Home','End'].indexOf(event.key) >= 0) keyboard = true;
+    }, true);
+    document.addEventListener('focusin', function (event) {
+      clearFocus();
+      var visible = false;
+      try { visible = event.target.matches(':focus-visible'); } catch (_) {}
+      if (!keyboard && !visible) return;
+      nodes.forEach(function (node) {
+        if (!disabled(node) && (node === event.target || node.contains(event.target))) node.classList.add('ph-keyboard');
+      });
+    });
+    document.addEventListener('focusout', function (event) {
+      nodes.forEach(function (node) {
+        if (!event.relatedTarget || !node.contains(event.relatedTarget)) node.classList.remove('ph-keyboard');
+      });
+    });
+    function clearAll() { clearMouse(); clearFocus(); }
+    window.addEventListener('blur', clearAll);
+    window.addEventListener('pagehide', clearAll);
+    document.addEventListener('visibilitychange', function () { if (document.hidden) clearAll(); });
+    document.documentElement.setAttribute('data-plura-all-hover-ready', '20260919-all-1');
+    main.setAttribute('data-plura-all-hover-ready', '20260919-all-1');
+    main.setAttribute('data-plura-hover-targets', String(nodes.length));
+  }
+  // Bind hover only after the common header/footer and the unchanged site.js are ready.
+  function startAfterSharedLayout() {
+    if (window.PLURA_INCLUDES_READY) window.PLURA_INCLUDES_READY.then(init);
+    else init();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', startAfterSharedLayout, {once:true});
+  else startAfterSharedLayout();
+}());
+
+</script>
+</body>
+</html>
