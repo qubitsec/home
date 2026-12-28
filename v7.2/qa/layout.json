@@ -6,84 +6,6 @@
       "scrollWidth": 390,
       "removedLinks": 0,
       "missingImages": [],
-      "resourceText": [
-        {
-          "text": "플랫폼을 이해하는기술 문서",
-          "client": 70,
-          "scroll": 70
-        },
-        {
-          "text": "구성 기능부터 설치와 운영 방법까지.",
-          "client": 30,
-          "scroll": 30
-        },
-        {
-          "text": "고객 환경에서쌓아온 신뢰.",
-          "client": 70,
-          "scroll": 70
-        },
-        {
-          "text": "PLURA를 선택한 고객사와 공개 고객 의견을 확인하세요.",
-          "client": 59,
-          "scroll": 59
-        },
-        {
-          "text": "보안 운영에 필요한기술 인사이트",
-          "client": 70,
-          "scroll": 70
-        },
-        {
-          "text": "공격 분석과 보안 기술에 대한 이야기.",
-          "client": 30,
-          "scroll": 30
-        }
-      ],
-      "file": "index.html"
-    },
-    {
-      "width": 1440,
-      "scrollWidth": 1440,
-      "removedLinks": 0,
-      "missingImages": [],
-      "resourceText": [
-        {
-          "text": "플랫폼을 이해하는기술 문서",
-          "client": 64,
-          "scroll": 64
-        },
-        {
-          "text": "구성 기능부터 설치와 운영 방법까지.",
-          "client": 30,
-          "scroll": 30
-        },
-        {
-          "text": "고객 환경에서쌓아온 신뢰.",
-          "client": 64,
-          "scroll": 64
-        },
-        {
-          "text": "PLURA를 선택한 고객사와 공개 고객 의견을 확인하세요.",
-          "client": 59,
-          "scroll": 59
-        },
-        {
-          "text": "보안 운영에 필요한기술 인사이트",
-          "client": 64,
-          "scroll": 64
-        },
-        {
-          "text": "공격 분석과 보안 기술에 대한 이야기.",
-          "client": 30,
-          "scroll": 30
-        }
-      ],
-      "file": "index.html"
-    },
-    {
-      "width": 390,
-      "scrollWidth": 390,
-      "removedLinks": 0,
-      "missingImages": [],
       "resourceText": [],
       "file": "platform_xdr.html"
     },
@@ -254,22 +176,6 @@
       "missingImages": [],
       "resourceText": [],
       "file": "zero-day.html"
-    },
-    {
-      "width": 390,
-      "scrollWidth": 390,
-      "removedLinks": 0,
-      "missingImages": [],
-      "resourceText": [],
-      "file": "customer.html"
-    },
-    {
-      "width": 1440,
-      "scrollWidth": 1440,
-      "removedLinks": 0,
-      "missingImages": [],
-      "resourceText": [],
-      "file": "customer.html"
     },
     {
       "width": 390,
@@ -509,21 +415,6 @@
       "width": 1024,
       "scrollWidth": 1024,
       "file": "index.html"
-    },
-    {
-      "width": 320,
-      "scrollWidth": 320,
-      "file": "customer.html"
-    },
-    {
-      "width": 768,
-      "scrollWidth": 768,
-      "file": "customer.html"
-    },
-    {
-      "width": 1024,
-      "scrollWidth": 1024,
-      "file": "customer.html"
     },
     {
       "width": 320,

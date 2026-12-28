@@ -96,8 +96,8 @@
     },
     {
       "file": "customer.html",
-      "title": "고객 사례",
-      "description": "기존 공개 PLURA 고객사와 고객 의견. 환경별 도입 범위와 확인 가능한 결과를 중심으로 검토하세요.",
+      "title": "적용 산업",
+      "description": "건설·부동산, 금융권, 비영리재단 등 다양한 산업에서 PLURA를 활용해 보호할 정보와 대응할 위협을 살펴보세요.",
       "section": "resources",
       "core": true
     },

@@ -38,7 +38,7 @@
 | 데이터 유출 | `ko/data-exfiltration.html` |
 | 랜섬웨어 | `ko/ransomware.html` |
 | 제로데이·우회 공격 | `ko/zero-day.html` |
-| 고객 사례 | `ko/customer.html` |
+| 적용 산업 | `ko/customer.html` |
 | 기술 검증·시연 | `ko/validation.html` |
 | 영상·자료실 | `ko/video.html` |
 | 기술·신뢰 | `ko/trust.html` |
