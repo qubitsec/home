@@ -3,6 +3,11 @@
   'use strict';
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+  const copyrightYear = $('[data-copyright-year]');
+  if (copyrightYear) {
+    copyrightYear.textContent = '–' + new Intl.DateTimeFormat('en-US', { year: 'numeric', timeZone: 'Asia/Seoul' }).format(new Date());
+  }
+
   const nav = $('#primary-nav');
   const toggle = $('#menu-toggle');
   const groups = $$('.nav-group');

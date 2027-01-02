@@ -342,6 +342,13 @@ function initPartnerSwiper() {
   });
 }
 
+function updateCopyrightYear() {
+  var target = document.querySelector('[data-copyright-year]');
+  if (!target) return;
+  var year = new Intl.DateTimeFormat('en-US', { year: 'numeric', timeZone: 'Asia/Seoul' }).format(new Date());
+  target.textContent = target.getAttribute('data-copyright-year') + year + '.';
+}
+
 /* ===========================
    HTML Partials 인클루드
    - DOM 생성 후 실행 보장
@@ -360,6 +367,7 @@ $(function () {
         console.error('[include] failed:', path, status, xhr && xhr.status);
         return;
       }
+      if (path.endsWith('p_footer.html')) updateCopyrightYear();
       if (typeof initPartnerSwiper === 'function') initPartnerSwiper();
       if (window.AOS && AOS.refreshHard) { try { AOS.refreshHard(); } catch (e) {} }
     });

@@ -7,6 +7,7 @@ window.addEventListener('load', function() {
 			xhttp.onreadystatechange = function () {
 				if (this.readyState == 4 && this.status == 200) {
 					el.outerHTML = this.responseText;
+					if (includePath.endsWith('p_footer.html')) updateCopyrightYear();
 				}
 			};
 			xhttp.open('GET', includePath, true);

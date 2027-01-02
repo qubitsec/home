@@ -75,7 +75,7 @@
     © <span id="year"></span> Qubit Security Inc.
   </footer>
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('year').textContent = new Intl.DateTimeFormat('en-US', { year: 'numeric', timeZone: 'Asia/Seoul' }).format(new Date());
   </script>
 </body>
 </html>
